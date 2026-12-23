@@ -1,0 +1,12 @@
+# Detector classes (as named in the labeled data) -> FAQ refraction they count toward.
+# Each refraction is graded separately; "damage" and "discolored" are NOT merged.
+classes:
+  healthy:    {refraction: null,         counts_in_N: true}
+  damage:     {refraction: damaged,      counts_in_N: true}
+  discolored: {refraction: discolored,   counts_in_N: true}
+  shriveled:  {refraction: shriveled_immature, counts_in_N: true}
+  immature:   {refraction: shriveled_immature, counts_in_N: true}
+  weeveled:   {refraction: weevilled,    counts_in_N: true}
+  fungus:     {refraction: fungus,       counts_in_N: true}   # TODO confirm: nil limit vs. part of "damaged"
+  broken:     {refraction: broken,       counts_in_N: true}   # TODO limit TBD vs IS 2813; reported, not graded
+  FM:         {refraction: foreign_matter, counts_in_N: false} # foreign matter is not a kernel

@@ -1,0 +1,21 @@
+# IS 16518:2018 "Maize - Specification", clause 4.3, Table 1 (read from the public BIS PDF on 2026-11-17).
+# https://services.bis.gov.in/tmp/1734846694.pdf
+# Limits are the MAXIMUM allowed percent for each grade. Only the characteristics a photo can speak to are graded.
+#
+# Bases in the standard: damaged and immature+shrivelled are % BY WEIGHT (we only have counts, so these are a
+# count proxy, same caveat as the FAQ mode); weevilled is % BY COUNT (our count share is the right quantity).
+graded:
+  damaged:            {I: 1.0, II: 2.0, III: 3.0, IV: 4.0,  basis_in_standard: weight}
+  shriveled_immature: {I: 2.0, II: 4.0, III: 6.0, IV: 6.0,  basis_in_standard: weight}
+  weevilled:          {I: 2.0, II: 4.0, III: 6.0, IV: 8.0,  basis_in_standard: count}
+grades: [I, II, III, IV]          # best first
+# Not graded here, and why:
+not_graded:
+  foreign_matter: "inorganic and organic limits are by weight, found by sieving and carbon tetrachloride separation (Annex A); a photo cannot do that and our FM class does not split organic/inorganic"
+  other_edible_grains: "no detector class"
+  varietal_admixture: "no detector class"
+  moisture: "not visible"
+  uric_acid: "not visible"
+  aflatoxin: "not visible"
+  discolored: "clause 4.1(c) requires maize free from discolouration but Table 1 gives no numeric limit and no definition"
+  broken: "not in Table 1"
