@@ -24,14 +24,25 @@ Report draft: `docs/report_draft.md`. Data audit and group-aware split: `docs/da
 Cluster job chains: `scripts/slurm/submit_*.sh`. External check on Kiwoli 2026 (doi:10.7910/DVN/IWAUTS):
 `docs/external_kiwoli_plan.md`, `scripts/external_kiwoli.py`.
 
-## Demo
-The trained model (baseline YOLO11l, 1280 px, seed 0) is attached to the v1.0 release, not stored in the repository:
+## Run the demo
+Needs Python 3.10 or newer; a laptop CPU is enough (no GPU). The trained model (baseline YOLO11l, 1280 px, seed 0)
+is attached to the v1.0 release, not stored in the repository.
 
-    gh release download v1.0 --repo bhargavikumar13/grainlens --pattern "grainlens_yolo11l_1280_s0.pt" --dir weights
+    git clone https://github.com/bhargavikumar13/grainlens.git
+    cd grainlens
+    python3 -m venv .venv && source .venv/bin/activate        # Windows: .venv\Scripts\activate
+    pip install -r requirements.txt                          # includes PyTorch via ultralytics; large download
+    mkdir -p weights
+    curl -L -o weights/grainlens_yolo11l_1280_s0.pt https://github.com/bhargavikumar13/grainlens/releases/download/v1.0/grainlens_yolo11l_1280_s0.pt
     python app/gradio_app.py --weights weights/grainlens_yolo11l_1280_s0.pt
 
-Open the printed http://127.0.0.1:7860 link, upload a photo of a maize tray, and press Grade. On a laptop CPU a
-photo takes a few seconds.
+Without curl, download `grainlens_yolo11l_1280_s0.pt` from the repository's Releases page into `weights/`.
+Open the printed http://127.0.0.1:7860 link, upload a photo of a maize tray, and press Grade. A photo takes a few
+seconds on a laptop CPU. The app warns when it finds fewer than 100 kernels (close-ups are outside what the model
+handles) and returns REVIEW when the verdict depends on low-confidence detections.
+
+## Branches
+Everything (code, experiments, reports and the paper) is on `main`; the trained model is on the v1.0 release.
 
 ## Notes
 - Images and weights are not in the repository (see `.gitignore`); the image collection is the 2022 maize kernel
