@@ -1,0 +1,7 @@
+pyyaml
+numpy
+pillow
+pycocotools
+ultralytics
+gradio
+pytest

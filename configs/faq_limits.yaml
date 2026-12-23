@@ -1,0 +1,11 @@
+# Maize limits, percent. Values come from the project proposal and MUST be
+# re-checked against the FCI FAQ document before any result is reported.
+# limit: null  -> reported but not graded.
+limits:
+  foreign_matter:     {limit: 1.0, basis: count}  # TODO confirm basis: FAQ is by weight; count is a proxy until weight model exists
+  damaged:            {limit: 1.5, basis: count}
+  discolored:         {limit: 4.5, basis: count}  # "slightly damaged and discolored"
+  shriveled_immature: {limit: 3.0, basis: count}
+  weevilled:          {limit: 1.0, basis: count}
+  broken:             {limit: null, basis: count} # TBD vs IS 2813
+rounding_decimals: 1
