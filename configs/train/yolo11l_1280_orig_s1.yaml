@@ -1,0 +1,12 @@
+# Leak check (docs/leak_check_plan.md): baseline recipe on the ORIGINAL (leaky) split.
+# One file = one experiment. Edit only via a new file so every result maps to a config.
+model: yolo11l.pt        # AGPL-3.0 weights/code (ultralytics); note in README/report
+data: data/yolo_orig/data.yaml
+imgsz: 1280
+epochs: 100
+batch: 8
+seed: 1
+patience: 30
+workers: 8               # keep the GPU fed: idle nodes are shut down after 20 min of low utilisation
+project: runs
+name: yolo11l_1280_orig_s1
