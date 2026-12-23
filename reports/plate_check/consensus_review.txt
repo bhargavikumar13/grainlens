@@ -1,0 +1,9 @@
+plate     | single s0 (0.25 vs 0.7) | 3-seed consensus | defect counts: majority / all-trusted single s0
+p1 blue  | REVIEW disputed=['damaged', 'shriveled_immature'] | REVIEW fail_all=['damaged', 'foreign_matter', 'shriveled_immature'] fail_unan=['foreign_matter', 'shriveled_immature']
+           majority: weev=2 imma=24 shri=6 dama=0 fung=10 disc=7 | s0: weev=3 imma=31 shri=8 dama=0 fung=5 disc=10
+p2 black | REVIEW disputed=['discolored', 'weevilled'] | REVIEW fail_all=['damaged', 'foreign_matter', 'shriveled_immature'] fail_unan=['foreign_matter', 'shriveled_immature']
+           majority: weev=2 imma=19 shri=7 dama=0 fung=6 disc=12 | s0: weev=5 imma=28 shri=5 dama=0 fung=2 disc=15
+pA paper | REVIEW disputed=['weevilled'] | FAIL   fail_all=['foreign_matter', 'shriveled_immature'] fail_unan=['foreign_matter', 'shriveled_immature']
+           majority: weev=2 imma=56 shri=4 dama=0 fung=1 disc=2 | s0: weev=5 imma=54 shri=4 dama=3 fung=1 disc=1
+pC paper | REVIEW disputed=['shriveled_immature', 'weevilled'] | REVIEW fail_all=['foreign_matter', 'shriveled_immature', 'weevilled'] fail_unan=['foreign_matter', 'shriveled_immature']
+           majority: weev=3 imma=21 shri=3 dama=0 fung=2 disc=0 | s0: weev=7 imma=27 shri=0 dama=0 fung=1 disc=2

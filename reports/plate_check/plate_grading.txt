@@ -1,0 +1,17 @@
+Model verdict per plate (class-agnostic merge, conf>=0.25) and refraction shares %, by confidence floor
+pC paper  floor 0.0: FAIL fail=['foreign_matter', 'shriveled_immature', 'weevilled'] N=275 damag=0.4 disco=0.7 shriv=9.8 weevi=2.5 broke=4.7
+pC paper  floor 0.5: FAIL fail=['shriveled_immature', 'weevilled'] N=284 damag=0.0 disco=0.0 shriv=3.5 weevi=1.4 broke=2.5
+pC paper  floor 0.6: PASS fail=[] N=284 damag=0.0 disco=0.0 shriv=1.8 weevi=0.0 broke=1.4
+pC paper  floor 0.7: PASS fail=[] N=285 damag=0.0 disco=0.0 shriv=1.4 weevi=0.0 broke=0.7
+pA paper  floor 0.0: FAIL fail=['foreign_matter', 'shriveled_immature', 'weevilled'] N=270 damag=1.5 disco=0.4 shriv=21.5 weevi=1.9 broke=1.1
+pA paper  floor 0.5: FAIL fail=['foreign_matter', 'shriveled_immature', 'weevilled'] N=278 damag=0.4 disco=0.0 shriv=11.9 weevi=1.1 broke=0.4
+pA paper  floor 0.6: FAIL fail=['foreign_matter', 'shriveled_immature'] N=280 damag=0.0 disco=0.0 shriv=7.9 weevi=0.4 broke=0.4
+pA paper  floor 0.7: FAIL fail=['shriveled_immature'] N=281 damag=0.0 disco=0.0 shriv=3.2 weevi=0.4 broke=0.4
+p2 black  floor 0.0: FAIL fail=['foreign_matter', 'discolored', 'shriveled_immature', 'weevilled'] N=309 damag=0.6 disco=4.9 shriv=10.7 weevi=1.6 broke=2.9
+p2 black  floor 0.5: FAIL fail=['foreign_matter', 'shriveled_immature'] N=321 damag=0.6 disco=1.6 shriv=6.9 weevi=0.6 broke=2.5
+p2 black  floor 0.6: FAIL fail=['foreign_matter', 'shriveled_immature'] N=321 damag=0.3 disco=0.9 shriv=5.3 weevi=0.0 broke=2.2
+p2 black  floor 0.7: FAIL fail=['foreign_matter', 'shriveled_immature'] N=322 damag=0.0 disco=0.6 shriv=3.1 weevi=0.0 broke=0.9
+p1 blue   floor 0.0: FAIL fail=['foreign_matter', 'damaged', 'shriveled_immature'] N=289 damag=1.7 disco=3.5 shriv=13.5 weevi=1.0 broke=3.5
+p1 blue   floor 0.5: FAIL fail=['foreign_matter', 'shriveled_immature'] N=301 damag=0.7 disco=1.0 shriv=7.0 weevi=0.3 broke=1.3
+p1 blue   floor 0.6: FAIL fail=['shriveled_immature'] N=303 damag=0.0 disco=0.3 shriv=5.0 weevi=0.3 broke=0.7
+p1 blue   floor 0.7: PASS fail=[] N=303 damag=0.0 disco=0.3 shriv=2.0 weevi=0.3 broke=0.7

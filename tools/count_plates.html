@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GrainLens plate counter</title>
+<style>
+  :root { --bg:#f6f5f1; --fg:#1c1b19; --card:#fff; --line:#d9d6cc; --accent:#1f6f4a; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161513; --fg:#ecebe6; --card:#201f1c; --line:#3a3833; --accent:#4cc28a; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.45 system-ui,sans-serif; }
+  header { padding:12px 16px; border-bottom:1px solid var(--line); display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
+  h1 { font-size:17px; margin:0 8px 0 0; }
+  button, input[type=number], select { font:inherit; color:inherit; background:var(--card); border:1px solid var(--line); border-radius:6px; padding:5px 10px; }
+  button { cursor:pointer; } button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  main { display:grid; grid-template-columns:1fr 270px; gap:12px; padding:12px 16px; }
+  @media (max-width:800px) { main { grid-template-columns:1fr; } }
+  #viewer { height:78vh; overflow:auto; background:#000; border-radius:8px; position:relative; }
+  #stage { position:relative; display:inline-block; }
+  #stage img { display:block; user-select:none; -webkit-user-drag:none; cursor:crosshair; }
+  .dot { position:absolute; width:12px; height:12px; margin:-6px 0 0 -6px; border-radius:50%; border:2px solid #fff; pointer-events:none; }
+  aside { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px; align-self:start; }
+  .cls { display:flex; align-items:center; gap:8px; padding:5px 6px; border-radius:6px; cursor:pointer; border:2px solid transparent; }
+  .cls.on { border-color:var(--accent); } .sw { width:14px; height:14px; border-radius:50%; flex:none; }
+  .cls .n { margin-left:auto; font-variant-numeric:tabular-nums; font-weight:600; }
+  small, .muted { color:color-mix(in srgb, var(--fg) 62%, transparent); }
+  #warn { color:#b3261e; }
+</style>
+</head>
+<body>
+<header>
+  <h1>GrainLens plate counter</h1>
+  <label>Plates folder <input id="folder" type="file" webkitdirectory multiple></label>
+  <label>Shuffle seed <input id="seed" type="number" value="7" style="width:70px"></label>
+  <button id="start" class="primary">Start</button>
+  <span id="progress" class="muted"></span>
+</header>
+<main>
+  <div id="viewer"><div id="stage"><img id="img" alt=""></div></div>
+  <aside>
+    <div><b id="fname">No plate loaded</b></div>
+    <div class="muted" id="gline"></div>
+    <p style="margin:8px 0"><small>Select a class (keys 1-9), then click every kernel of that class.
+    <b>Z</b> undoes the last mark, <b>←/→</b> moves between plates, <b>+/-</b> zooms.
+    Count <u>every</u> kernel, healthy ones included.</small></p>
+    <div id="classes"></div>
+    <hr style="border:0;border-top:1px solid var(--line)">
+    <div>Total kernels (without FM): <b id="tot">0</b></div>
+    <div style="margin:8px 0;display:flex;gap:6px;flex-wrap:wrap">
+      <button id="undo">Undo (Z)</button><button id="prev">&larr; Prev</button><button id="next">Next &rarr;</button>
+      <button id="zin">+</button><button id="zout">&minus;</button>
+    </div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap">
+      <button id="csv" class="primary">Export counts CSV</button><button id="json">Export points JSON</button>
+    </div>
+    <p id="warn"></p>
+    <p><small>Blind protocol: this tool never loads the model's boxes or any earlier labels. Label from the photo only.
+    Use the same class definitions as the 2022 labels (ask the data owner for the labeling guide).
+    Standard wording: damaged = sprouted or internally damaged by heat, microbes, moisture or weather;
+    immature/shriveled = not properly developed; weevilled = partly or wholly bored by insects; FM = anything that is not a grain.</small></p>
+  </aside>
+</main>
+<script>
+const CLASSES = [["healthy","#2ea043"],["FM","#a0642a"],["shriveled","#e6a014"],["fungus","#d21ed2"],["broken","#1e6ee6"],
+                 ["immature","#f0dc28"],["damage","#dc2828"],["weeveled","#14bec8"],["discolored","#7840c8"]];
+const store = (() => { try { localStorage.setItem("t","1"); localStorage.removeItem("t"); return localStorage; } catch (e) { return null; } })();
+const KEY = "grainlens-plate-marks-v1";
+let marks = {};              // filename -> [[x,y,cls], ...] with x,y as fractions of the image
+try { marks = JSON.parse((store && store.getItem(KEY)) || "{}"); } catch (e) { marks = {}; }
+let queue = [], pos = 0, cls = 0, zoom = 0.5;   // zoom = fraction of natural width, capped by the viewer
+
+const $ = id => document.getElementById(id);
+function save() { try { store && store.setItem(KEY, JSON.stringify(marks)); } catch (e) {} }
+
+function mulberry32(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a);
+  t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function shuffle(arr, rnd) { for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; } return arr; }
+function tsOf(name) { const m = name.match(/(\d{8})-(\d{6})/); if (!m) return null;
+  const d = m[1], t = m[2]; return Date.UTC(+d.slice(0,4), +d.slice(4,6) - 1, +d.slice(6,8), +t.slice(0,2), +t.slice(2,4), +t.slice(4,6)) / 1000; }
+
+// One image per capture group (gaps of <= 15 min are the same tray photographed again), then shuffled so any
+// prefix of the queue is an unbiased random sample.
+function buildQueue(files, seed) {
+  const rnd = mulberry32(seed);
+  const items = files.filter(f => /\.(jpe?g|png)$/i.test(f.name)).map(f => ({ f, ts: tsOf(f.name) }));
+  const stamped = items.filter(i => i.ts !== null).sort((a, b) => a.ts - b.ts), plain = items.filter(i => i.ts === null);
+  const groups = []; stamped.forEach((it, k) => { if (k && it.ts - stamped[k - 1].ts <= 900) groups[groups.length - 1].push(it); else groups.push([it]); });
+  const picked = groups.map((g, gi) => { const it = g[Math.floor(rnd() * g.length)]; it.group = gi + 1; it.gsize = g.length; return it; });
+  plain.forEach((it, k) => { it.group = groups.length + k + 1; it.gsize = 1; picked.push(it); });
+  return shuffle(picked, rnd);
+}
+
+function counts(name) { const c = Array(9).fill(0); (marks[name] || []).forEach(m => c[m[2]]++); return c; }
+function render() {
+  const it = queue[pos]; if (!it) return;
+  const name = it.f.name; $("fname").textContent = name;
+  $("gline").textContent = `plate ${pos + 1} of ${queue.length}; capture group ${it.group} (${it.gsize} photo${it.gsize > 1 ? "s" : ""}, one counted)`;
+  const img = $("img"); img.onload = () => { img.style.width = Math.round(img.naturalWidth * zoom) + "px"; drawDots(); };
+  if (img.dataset.name !== name) { img.dataset.name = name; if (img.dataset.url) URL.revokeObjectURL(img.dataset.url);
+    img.dataset.url = URL.createObjectURL(it.f); img.src = img.dataset.url; } else { drawDots(); }
+  const done = queue.filter(q => (marks[q.f.name] || []).length).length;
+  $("progress").textContent = `${done} of ${queue.length} plates started`;
+}
+function drawDots() {
+  const stage = $("stage"); stage.querySelectorAll(".dot").forEach(d => d.remove());
+  const it = queue[pos]; if (!it) return; const ms = marks[it.f.name] || [];
+  ms.forEach(m => { const d = document.createElement("div"); d.className = "dot"; d.style.left = (m[0] * 100) + "%"; d.style.top = (m[1] * 100) + "%";
+    d.style.background = CLASSES[m[2]][1]; stage.appendChild(d); });
+  const c = counts(it.f.name);
+  $("classes").innerHTML = CLASSES.map((k, i) => `<div class="cls ${i === cls ? "on" : ""}" data-i="${i}"><span class="sw" style="background:${k[1]}"></span>
+    <span>${i + 1} ${k[0]}</span><span class="n">${c[i]}</span></div>`).join("");
+  $("tot").textContent = c.reduce((a, b, i) => a + (i === 1 ? 0 : b), 0);
+  $("warn").textContent = (marks[it.f.name] || []).length === 0 ? "" : (c[0] === 0 ? "No healthy kernels marked on this plate. Is that right?" : "");
+}
+function addMark(ev) {
+  const it = queue[pos]; if (!it) return; const img = $("img"), r = img.getBoundingClientRect();
+  const x = (ev.clientX - r.left) / r.width, y = (ev.clientY - r.top) / r.height; if (x < 0 || x > 1 || y < 0 || y > 1) return;
+  (marks[it.f.name] = marks[it.f.name] || []).push([+x.toFixed(5), +y.toFixed(5), cls]); save(); render();
+}
+function undo() { const it = queue[pos]; if (it && marks[it.f.name] && marks[it.f.name].length) { marks[it.f.name].pop(); save(); render(); } }
+function go(d) { if (queue.length) { pos = (pos + d + queue.length) % queue.length; render(); } }
+function setZoom(f) { zoom = Math.max(0.1, Math.min(2, zoom * f)); const img = $("img"); if (img.naturalWidth) img.style.width = Math.round(img.naturalWidth * zoom) + "px"; }
+function download(name, text, type) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); }
+function exportCsv() {
+  const head = ["file", "capture_group", ...CLASSES.map(k => k[0]), "total_marks"];
+  const rows = queue.filter(q => (marks[q.f.name] || []).length).map(q => { const c = counts(q.f.name);
+    return [q.f.name, q.group, ...c, c.reduce((a, b) => a + b, 0)]; });
+  download("plate_counts.csv", [head, ...rows].map(r => r.join(",")).join("\n") + "\n", "text/csv");
+}
+$("start").onclick = () => { const files = [...$("folder").files]; if (!files.length) { alert("Choose the plates folder first."); return; }
+  queue = buildQueue(files, +$("seed").value || 7); pos = Math.max(0, queue.findIndex(q => !(marks[q.f.name] || []).length)); render(); };
+$("img").addEventListener("click", addMark);
+$("classes").addEventListener("click", e => { const row = e.target.closest(".cls"); if (row) { cls = +row.dataset.i; drawDots(); } });
+$("undo").onclick = undo; $("prev").onclick = () => go(-1); $("next").onclick = () => go(1);
+$("zin").onclick = () => setZoom(1.25); $("zout").onclick = () => setZoom(0.8);
+$("csv").onclick = exportCsv;
+$("json").onclick = () => download("plate_points.json", JSON.stringify(marks), "application/json");
+document.addEventListener("keydown", e => { if (e.target.tagName === "INPUT") return;
+  if (e.key >= "1" && e.key <= "9") { cls = +e.key - 1; drawDots(); } else if (e.key === "z" || e.key === "Z") undo();
+  else if (e.key === "ArrowRight") go(1); else if (e.key === "ArrowLeft") go(-1); else if (e.key === "+" || e.key === "=") setZoom(1.25); else if (e.key === "-") setZoom(0.8); });
+</script>
+</body>
+</html>
