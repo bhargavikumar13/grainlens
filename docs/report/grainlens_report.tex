@@ -1,0 +1,515 @@
+\documentclass{article}
+\usepackage{iclr2025_conference,times}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{subcaption}
+\setlist{itemsep=1pt,topsep=3pt}
+\iclrfinalcopy
+
+\title{GrainLens: Grading Maize from One Photo,\\and How Far Its Numbers Can Be Trusted}
+
+\author{Bhargavi Priyasha Kumar, Vikash Agarwal\\
+Department of Computer Science\\
+New York University}
+
+\newcommand{\pend}[1]{\textcolor{red}{[#1]}}
+
+\begin{document}
+\maketitle
+\lhead{}
+
+\begin{abstract}
+Maize is traded on grade limits for each kind of defect, and inspectors check them by sorting a sample by hand.
+GrainLens grades a maize sample from one phone photo: a YOLO11 detector finds and classifies every kernel into nine
+classes, and the share of each defect is checked against the Fair Average Quality limits and the IS~16518:2018 grades.
+Most of this work is about whether the resulting numbers can be trusted. The dataset's own train/test split leaked
+(27 identical photos and 24 of 27 capture sessions on both sides); the same training recipe scores mAP50 0.94 on that
+split against 0.74 on a split grouped by physical sample. On the grouped split the app's PASS/FAIL verdict matches the
+labels on 95.5\% of held-out trays, but three attempts to improve the model, each run with three seeds and a keep rule
+written in advance, did not improve the verdicts: higher detection scores came with more wrongly failed trays. On 300
+photos from an independent public dataset, two seeds that score alike on our data find 73\% and 91\% of the kernels.
+Because a fixed confidence threshold proved fragile on real phone photos, the app returns REVIEW when its verdict depends
+on detections it is unsure of. Code, full history and the trained model:
+\url{https://github.com/bhargavikumar13/grainlens}.
+\end{abstract}
+
+\section{Introduction}
+
+Grain is bought and sold on its quality. For maize, a trader or a procurement agency takes a sample, sorts the kernels
+by eye into healthy and defective, and checks each defect against a limit: under the Fair Average Quality (FAQ)
+specification at most 1.5\% damaged kernels, 4.5\% slightly damaged and discoloured, 3.0\% shrivelled and immature,
+1.0\% weevilled and 1.0\% foreign matter \citep{wdra_maize}. The Indian standard IS~16518:2018 defines four grades with
+similar limits \citep{bis2018is16518}. Sorting by hand is slow, varies between inspectors, and needs trained staff at
+every collection point. A phone photo that could be graded automatically would make the check cheaper and repeatable.
+
+GrainLens is an application that does this (Figure~\ref{fig:teaser}). The user uploads one photo of a tray of kernels;
+a detector finds every kernel and assigns one of nine classes; the app counts the share of each defect and reports
+PASS or FAIL against the limits, with an IS~16518 grade. Detecting and classifying kernels is a standard object-detection
+problem, and we use a standard detector. What turned out to be hard, and what most of this report is about, is knowing
+whether the numbers it produces mean anything. Our main findings are:
+\begin{enumerate}[leftmargin=*]
+\item The dataset's original split leaked. Re-splitting by physical sample lowered mAP50 from about 0.94 to about 0.74
+for the same recipe (Section~\ref{sec:leak}).
+\item On the honest split, the verdict matches the labels on 95.5\% of held-out trays, but per-class recall ranges from
+0.97 (foreign matter) to 0.38 (discoloured), and the weak classes are the ones that decide close calls
+(Section~\ref{sec:baseline}).
+\item Three pre-planned attempts to improve the model did not improve the verdicts. One of them, adding 1,000 outside
+photos with coarse labels, tripled the rate of wrongly failed trays (Section~\ref{sec:variants}).
+\item On independent photos the model's behaviour depends strongly on the training seed, which our own validation
+numbers do not reveal (Section~\ref{sec:external}).
+\item A confidence threshold that looked safe on the held-out split changed the verdict on every real phone photo we
+tried, so the app reports REVIEW instead of guessing (Section~\ref{sec:review}).
+\end{enumerate}
+
+This project is submitted in the Agent Track; the Agent Log is Appendix~\ref{sec:agentlog}.
+
+\begin{figure}[t]
+\centering
+\begin{subfigure}{0.32\linewidth}\includegraphics[width=\linewidth]{fig/pass.jpg}\caption{Held-out tray: PASS}\end{subfigure}\hfill
+\begin{subfigure}{0.32\linewidth}\includegraphics[width=\linewidth]{fig/fail.jpg}\caption{Held-out tray: FAIL (damaged)}\end{subfigure}\hfill
+\begin{subfigure}{0.32\linewidth}\includegraphics[width=\linewidth]{fig/review.jpg}\caption{Unseen phone photo: REVIEW}\end{subfigure}
+\caption{GrainLens on three photos, with the detector's boxes (centre crops). (a) 60 healthy kernels from our held-out
+test split. (b) 61 kernels detected as damaged, from the same held-out group. (c) A real phone photo of a sample outside
+the dataset: 289 kernels; the verdict depends on detections below 0.7 confidence, so the app returns REVIEW and names
+the disputed defects (damaged, shrivelled and immature).}
+\label{fig:teaser}
+\end{figure}
+
+\section{Related Work}
+
+\textbf{Machine vision for grain quality.} Kernel inspection from images is an active applied area. GrainSet provides
+over 350K single-kernel images of four cereals, including maize, captured with a custom device and annotated by
+inspectors \citep{fan2023grainset}. Several works adapt YOLO detectors to maize: \citet{yang2024maize} detect moldy,
+germinated, intact and broken kernels in trays of about 20 kernels, and \citet{xia2024mildew} detect surface mildew on
+single seeds. These works report accuracy on a single split of one collection. Our setting differs in that a tray holds
+hundreds of kernels photographed with an ordinary phone, the output is a grade decided by small percentages, and the
+question we study is how far the reported accuracy transfers.
+
+\textbf{Leakage and evaluation.} \citet{kapoor2023leakage} survey data leakage across machine-learning-based science and
+show that correcting it often removes the reported advantage of a model; duplicates across splits are one of the
+leakage types they list. \citet{damour2022underspecification} show that training pipelines can produce models that score
+equally on held-out data yet behave differently under distribution shift, which is what we observe across seeds on
+independent photos. We follow both lines in practice: we split by physical sample, measure the size of the leak, and
+report every comparison over three seeds.
+
+\textbf{Abstaining when unsure.} Selective classification lets a model decline to predict when its confidence is low
+\citep{geifman2017selective}, and ensembles of independently trained models are a simple way to estimate that
+uncertainty \citep{lakshminarayanan2017ensembles}. Our REVIEW state is a tray-level version of this idea: the app
+abstains when the grade, not a single prediction, depends on uncertain detections.
+
+\section{Data and Method}
+
+\subsection{Dataset and audit}
+\label{sec:data}
+
+The data are 994 photos of maize trays with 36,815 box annotations in nine classes (healthy 15,631; foreign matter
+5,066; shrivelled 3,662; fungus 3,514; broken 2,537; immature 2,069; damaged 2,068; weevilled 1,623; discoloured 645).
+Most photos are around 12 megapixels (median $3120\times4032$). 84 photos are mixed trays with three or more classes;
+the rest mostly show one defect at a time. The original labelling guide was lost, so class definitions follow the FAQ
+and IS~16518 wording.
+
+The photos came with a train/valid/test split, and an audit found that it leaks (Figure~\ref{fig:leak}a). 27 photos are
+byte-identical copies stored under two file names on different sides of the split (8 between train and test). Of the 27
+capture sessions with two or more timestamped photos (photos taken within 15 minutes of one another), 24 are spread
+across splits, and 88 of the 99 original test photos come from a physical sample that also appears in the original
+training set. A perceptual-hash check flagged 55 further ``near-duplicate'' pairs, but when we viewed all 55 side by
+side only 3 were re-shots of the same tray; the rest were false matches between mostly white backgrounds, so we report
+only the 27 verified copies.
+
+\subsection{Group-aware split}
+We merged photos into groups that stand in for physical samples: identical bytes, near-duplicates, neighbouring camera
+counters, timestamps within five minutes and numbered file families. This gives 121 groups (the largest has 217 photos).
+Whole groups were assigned to train, valid and test (70/15/15 target, stratified on kernel counts), so no group is on
+two sides. The false near-duplicate matches only merged extra groups, which makes the split stricter, not leakier.
+Groups are inferred from file names and timestamps, so separate sessions of one collection can still fall on different
+sides; internal numbers remain upper bounds. The test split has 125 labelled trays (72 FAIL, 53 PASS) and the
+validation split 111 (76 FAIL, 35 PASS).
+
+\subsection{Detector and evaluation}
+The detector is YOLO11-large \citep{jocher2024yolo11} trained at 1,280 pixels for 100 epochs (batch 8, patience 30),
+with three seeds per configuration. Evaluation uses pycocotools \citep{lin2014coco} with up to 1,000 detections per
+image, since the default of 100 would truncate trays of several hundred kernels. Overlapping boxes of different classes
+are merged (IoU 0.5), kernels are counted at confidence 0.25, and confidence intervals come from bootstrapping over
+trays. Our mAP50 for seed 0 on validation is 0.812, against 0.836 from the ultralytics validator; we checked that the
+NMS IoU setting (0.6 against 0.7) does not explain the gap (it changed mAP50 by at most 0.001), and we report the
+pycocotools numbers throughout, so every comparison uses the same scorer. The demo model (seed 0) was fixed before any
+test number was read.
+
+\subsection{Grading}
+For each defect the app computes its count share of all kernels (foreign matter against kernels plus foreign pieces),
+rounds to one decimal and compares it with the FAQ limit; the tray fails if any defect fails. Fungus counts towards
+damaged and raises a separate mould warning, as IS~16518 requires. A second mode reports the IS~16518 grade (I--IV)
+from damaged, shrivelled-and-immature and weevilled. Both standards define most limits by weight; a photo gives counts,
+so count shares are a proxy (Section~\ref{sec:weight}). Weevilled is defined by count in both, so it needs no proxy.
+
+\subsection{The REVIEW state}
+\label{sec:review_method}
+Each photo is graded twice: once trusting every detection at confidence 0.25 or more, and once trusting only detections
+at 0.7 or more. If the verdict or the set of failing defects differs between the two, the app reports REVIEW and names
+the disputed defects; otherwise it reports PASS or FAIL. The same check is applied to the IS~16518 grade. The app also
+warns when it finds fewer than 100 kernels, since it was trained on trays of a few hundred.
+
+\section{Results}
+
+\subsection{How much the leak inflated the scores}
+\label{sec:leak}
+To measure the leak, we trained the same recipe on the original split and scored it on the original test split, with a
+plan written before the runs. The original test split has 81 labelled trays; unlabelled photos are dropped on both
+sides in the same way. Figure~\ref{fig:leak}b shows the result: over three seeds, mAP50 is $0.940\pm0.001$ on the leaky split against
+$0.735\pm0.021$ for the same seeds on our grouped split, a gap of 0.205, and verdict agreement is $0.988\pm0.013$ against
+$0.955\pm0.012$ (wrongly failed trays 0.037 against 0.100). A naive evaluation would have reported an mAP50 about 0.2
+higher and near-perfect verdicts. The two test sets contain different photos, so part of the gap may be difficulty; but
+since 88 of the 99 original test photos share a physical sample with the training set, leakage is the main explanation.
+
+\begin{figure}[t]
+\centering
+\begin{minipage}{0.40\linewidth}\centering
+\includegraphics[width=0.48\linewidth]{fig/dup.jpg}\hfill\includegraphics[width=0.48\linewidth]{fig/dup.jpg}\\[1pt]
+{\footnotesize \textit{in train}\hspace{0.30\linewidth}\textit{in test}}\\
+{\small (a)}
+\end{minipage}\hfill
+\begin{minipage}{0.58\linewidth}\centering
+\includegraphics[width=\linewidth]{fig/leak.pdf}\\
+{\small (b)}
+\end{minipage}
+\caption{The leak. (a) One of 27 photos stored twice under different names, once in the original training split and once
+in its test split (the two files are byte-identical). (b) The same recipe and seeds scored on the original split's test
+set and on our grouped split's test set (seed 0 is the demo model).}
+\label{fig:leak}
+\end{figure}
+
+\subsection{Baseline on the grouped split}
+\label{sec:baseline}
+
+\begin{table}[t]
+\caption{Baseline (YOLO11-large, 1,280 px), mean $\pm$ SD over three seeds on the grouped split. ``Wrong FAIL'' is the
+share of trays labelled PASS that the app fails; ``missed FAIL'' the share of FAIL trays it passes. Tray counts in brackets.}
+\label{tab:baseline}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccc}
+\toprule
+Split & mAP50 & mAP50--95 & Agreement & Wrong FAIL & Missed FAIL \\
+\midrule
+Valid (111) & $0.784\pm0.025$ & $0.554\pm0.023$ & $0.970\pm0.021$ & $0.095\pm0.066$ & $0.000$ \\
+Test (125) & $0.735\pm0.021$ & $0.540\pm0.016$ & $0.955\pm0.012$ & $0.100\pm0.022$ & $0.005\pm0.008$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:baseline} shows the baseline. On held-out trays from the dataset the verdict matches the labels on 95.5\%
+of trays, and missed FAILs are rare (one tray of 72 in one seed). The seed-to-seed spread in test mAP50 (0.718 to 0.758)
+is as large as the differences between configurations, which is why every comparison below uses three seeds.
+
+The model is not equally good on every class. Test recall, summed over seeds, is 0.97 for foreign matter, 0.94 broken,
+0.92 healthy, 0.86 fungus, 0.76 damaged, 0.71 shrivelled, 0.64 weevilled, 0.39 immature and 0.38 discoloured. Immature
+is mostly confused with shrivelled, which the grade merges (merged recall 0.79). Weevilled and discoloured are confused
+with healthy kernels, and these are the classes that decide close calls. Only 9 test trays lie near a limit; the
+model gets all 9 right in every seed, but 9 trays cannot establish near-threshold accuracy.
+
+\subsection{Trying to improve the model}
+\label{sec:variants}
+
+We tried three changes, each against a keep rule written before the run and each with three seeds
+(Figure~\ref{fig:variants}).
+
+\textbf{Stronger augmentation} (colour jitter, vertical flips, 15-degree rotation, mixup). Test mAP50 rose from 0.735 to
+0.776, but mAP50--95 fell from 0.540 to 0.503 (looser boxes), and the wrongly failed share rose from 10.0\% to 13.8\%. A
+higher detection score did not give better grades, so the plain model was kept.
+
+\textbf{Wider scale range} (random zoom 0.1$\times$ to 1.9$\times$), aimed at the different kernel sizes in phone photos.
+Validation mAP50 fell from 0.784 to 0.742 and wrongly failed trays doubled (0.095 to 0.200). The drop is concentrated in fungus and
+damaged; we suspect their surface texture is lost when kernels are shrunk, but did not test it. Not kept.
+
+\textbf{Adding 1,000 outside photos.} We added 1,000 single-kernel photos from an independent dataset
+\citep{kiwoli2026dataset} to the training set, chosen from shooting days that share no session with our external test
+images (Section~\ref{sec:external}). Their labels say only healthy or unhealthy; unhealthy kernels took the baseline
+model's defect class where it predicted one, and ``damaged'' otherwise, which happened for 623 of 642. The model learned
+to call too many kernels damaged, which has the tightest limit: on the test split the wrongly failed share rose from 10\%
+to 33\% (about 18 of 53 good trays, against 5). All four parts of the keep rule failed. Adding data whose labels are
+coarser than the task needs made the model worse, even though it targeted the right weakness.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\linewidth]{fig/variants.pdf}
+\caption{Each variant against the baseline on the grouped test split (mean $\pm$ SD over three seeds; dashed line: the
+baseline). Higher mAP50 did not come with fewer wrongly failed trays.}
+\label{fig:variants}
+\end{figure}
+
+\subsection{An independent check}
+\label{sec:external}
+
+\begin{table}[t]
+\caption{The frozen baseline on 300 photos from an independent dataset of white maize \citep{kiwoli2026dataset}
+(2,502 labelled kernels; labels Healthy/Unhealthy only). Recall: labelled kernels found (IoU $\ge$ 0.5). Agreement and
+sensitivity are on matched kernels, with our eight defect classes mapped to Unhealthy.}
+\label{tab:external}
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+Seed & Kernel recall & Healthy/unhealthy agreement & Unhealthy kernels caught \\
+\midrule
+0 (demo model) & 0.725 & 0.749 & 0.617 \\
+1 & 0.736 & 0.746 & 0.623 \\
+2 & 0.908 & 0.703 & 0.521 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+To measure behaviour on photos that share nothing with our data, we used a public dataset of 5,143 phone photos of
+white maize with expert labels per kernel \citep{kiwoli2026dataset}. Its labels fit our task only at the healthy versus
+unhealthy level, so the check is binary. With the plan written before inference, we sampled 300 of the 1,149 photos with
+at least five kernels and ran each baseline seed once with the app's settings (Table~\ref{tab:external}).
+
+The detector separates healthy from unhealthy kernels better than chance (seed 0: Cohen's $\kappa$ 0.47, precision 0.996)
+but misses four to five in ten unhealthy kernels. More striking is the spread between seeds: seeds 0 and 1 find 73\% of
+the kernels and seed 2 finds 91\%, although the three score almost the same on our own data; seed 2 in turn catches
+fewer unhealthy kernels. This is the underspecification \citet{damour2022underspecification} describe: validation on
+one collection does not pin down behaviour on a new one. The test is harder than the app's intended use (a different
+maize variety, cameras, backgrounds and distances), but it shows that our validation numbers cannot be read as
+performance on unfamiliar photos.
+
+\subsection{Real phone photos and the REVIEW state}
+\label{sec:review}
+
+We also ran the app on four phone photos of real samples from outside the dataset (two trays and two plates on paper,
+1,080 to 2,400 pixels wide). They have no human labels; reference counts were made by an AI agent by eye from tiled
+crops, blind to the model, and are not ground truth. Against those counts the model finds 7 to 12\% fewer kernels, and
+it flags many more immature kernels than are visible by eye.
+
+These photos changed how the app reports results. An earlier version of the pipeline counted low-confidence detections
+as healthy. On the grouped validation split a confidence floor of 0.6 to 0.7 looked like a free gain: wrongly failed
+trays fell from 0.057 to 0.029 at 0.6 and to 0 at 0.7, with no missed FAILs. But missed FAILs rise to 7.9\% at 0.8 and
+85.5\% at 0.9, and on the four phone photos the verdict changed with the floor on every one. The extreme case is
+Figure~\ref{fig:teaser}c: at a floor of 0.8 the photo passes, but only because 180 of its 289 kernels stop counting. A
+threshold chosen on held-out data was therefore not safe on real photos, so the app now reports a verdict only when it
+holds under both views (Section~\ref{sec:review_method}) and REVIEW otherwise. REVIEW fired on all four photos.
+
+\subsection{Counts instead of weight}
+\label{sec:weight}
+The limits are by weight, but a photo gives counts. We had no scale and no defective maize to weigh, so we ran a
+sensitivity analysis instead: for each defect we varied its weight relative to a healthy kernel from 0.3 to 1.5 on 2,000
+simulated trays and recorded where verdicts flip. If a damaged kernel weighs half a healthy one, the count share at which
+damaged reaches its 1.5\% weight limit is 2.96\%; for discoloured at half weight it is 8.61\% against a 4.5\% limit. Only
+one factor has any published support: a laboratory study of weevil infestation implies a weight factor near 0.33 for
+infested kernels \citep{rashid2021weevil}, although weevilled is graded by count anyway. The other factors are
+assumptions, and the analysis shows that verdicts near a limit depend on them.
+
+\section{Conclusion and Future Work}
+
+GrainLens grades maize from one photo and is accurate on trays like those it was trained on, with the verdict matching
+the labels on 95.5\% of held-out trays. Most of what we learned is about evaluation: a leaky split inflated mAP50 by about
+0.2; higher detection scores did not give better grades; adding outside photos with coarse labels made the model worse;
+and on unfamiliar photos the model's behaviour depends on the training seed in ways our validation could not show. The
+app therefore abstains with REVIEW when its verdict depends on uncertain detections.
+
+The clearest next step is labelled photos from real use: even a few dozen phone photos labelled per kernel would allow
+both training and an honest field test. A standard way of taking the photo (tray, background, distance) would bring
+field photos closer to the training data. Combining the three seed models is a cheap way to reduce the seed dependence
+we measured \citep{lakshminarayanan2017ensembles}. A second-stage classifier on kernel crops could help with the classes
+that are confused (we built and tested it but did not run it). Finally, weighing kernels of each defect would replace
+the weight assumptions with measurements.
+
+\section{Challenges and Learnings}
+
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Checking the data before the model.} The leak was only found because we looked for it. Measuring its size
+afterwards turned a suspicion into the clearest number in the project.
+\item \textbf{Checking our own checks.} The near-duplicate detector reported 55 pairs that, viewed side by side, were
+mostly different trays. We now treat automated audit results as candidates to inspect, not as findings.
+\item \textbf{Deciding the keep rule before the run.} Writing down what would count as better before each experiment
+stopped us from reading a gain into noise, which mattered because three seeds often differed as much as two
+configurations.
+\item \textbf{Demo hygiene.} A first demo video used two trays that turned out to be in our training split; we caught
+this when checking the photos against the split file and re-recorded it with held-out trays.
+\item \textbf{Shared cluster.} Training jobs were repeatedly cancelled or held by the scheduler, and one evaluation took
+four attempts. Short, resumable jobs with saved predictions kept the work moving.
+\item \textbf{Open question.} The 0.812 against 0.836 mAP50 gap between pycocotools and the ultralytics validator is not
+explained by the NMS setting; we did not find its cause.
+\end{enumerate}
+
+\section{Individual Contributions}
+
+\textbf{Track.} Agent Track (as declared in our proposal); see the Agent Log in Appendix~\ref{sec:agentlog}.
+
+\textbf{Vikash Agarwal} led the data and the model: the data audit and the leak check, the group-aware split, training
+on the cluster (the baseline, three seeds and the three improvement attempts with their keep rules), and Sections~3.1--3.3 and
+4.1--4.3 of this report.
+\textbf{Bhargavi Priyasha Kumar} led grading, verification and the app: checking the FAQ limits against the official
+schedule, the IS~16518 mode and the fungus decision, the evaluation design (pycocotools scoring, verdict agreement and
+wrongly failed trays, the unit tests), the independent check and the REVIEW state, the Gradio demo, the repository and
+the release, and Sections~2, 3.4--3.5 and 4.4--4.6 and the Agent Log.
+\textbf{Both} planned the project, directed the agent, reviewed every result, prepared the presentation and wrote the
+conclusion. The code and most analyses were written by an AI agent (Claude) under the authors' direction, and the
+authors checked its results; the reference counts on the four phone photos were also made by the agent and are labelled
+as such.
+
+\textbf{Disclosures.} GrainLens builds on a team member's earlier maize-grading work; all code and experiments here are
+new, and the training images come from that earlier work's image collection. The independent dataset is used under
+CC~BY~4.0. Ultralytics YOLO is licensed under AGPL-3.0.
+
+\bibliography{refs}
+\bibliographystyle{iclr2025_conference}
+
+\appendix
+\section{Appendix}
+
+\subsection{Variant details}
+
+\begin{table}[h]
+\caption{All variants, mean $\pm$ SD over three seeds. ``Valid'' and ``Test'' are the grouped splits.}
+\centering\small
+\begin{tabular}{lcccc}
+\toprule
+& Baseline & Augmentation & Wider scale & + external photos \\
+\midrule
+Valid mAP50 & $0.784\pm0.025$ & $0.794\pm0.003$ & $0.742\pm0.019$ & $0.725\pm0.018$ \\
+Valid verdict agreement & $0.970\pm0.021$ & $0.973\pm0.018$ & $0.934\pm0.019$ & $0.931\pm0.005$ \\
+Valid wrong FAIL & $0.095\pm0.066$ & $0.086\pm0.057$ & $0.200\pm0.050$ & $0.219\pm0.017$ \\
+Test mAP50 & $0.735\pm0.021$ & $0.776\pm0.011$ & $0.694\pm0.037$ & $0.701\pm0.031$ \\
+Test mAP50--95 & $0.540\pm0.016$ & $0.503\pm0.023$ & $0.513\pm0.025$ & $0.522\pm0.027$ \\
+Test verdict agreement & $0.955\pm0.012$ & $0.941\pm0.009$ & $0.941\pm0.039$ & $0.859\pm0.017$ \\
+Test wrong FAIL & $0.100\pm0.022$ & $0.138\pm0.022$ & $0.138\pm0.093$ & $0.333\pm0.039$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Keep rule for the external-photo variant (means over three seeds, against the baseline): kernel recall on the 300
+independent photos at least +0.05 (observed +0.012), validation verdict agreement no worse than $-$0.01 ($-$0.039),
+wrongly failed trays no worse than +0.03 (+0.124), validation mAP50 no worse than $-$0.02 ($-$0.059). The added photos
+share people, maize variety and setup with the independent test photos, so that check is not fully independent for
+this variant.
+
+\subsection{Limits}
+\begin{itemize}[leftmargin=*]
+\item One collection, split by inferred physical sample; only 9 test trays lie near a limit, so accuracy at the
+threshold is not established.
+\item No human-labelled field photos; the four phone photos have AI-assisted reference counts only.
+\item Count shares stand in for weight shares (except weevilled); foreign matter, moisture, admixture and toxins cannot
+be judged from a photo.
+\item The detector misses most kernels in close-ups of a few large kernels; the app warns below 100 kernels.
+\item The independent check is binary (healthy or unhealthy) and uses a different maize variety; it is not a grading
+result.
+\end{itemize}
+
+\subsection{Reproducing}
+The repository (\url{https://github.com/bhargavikumar13/grainlens}) contains the group-aware split (\texttt{data/splits.csv}), every configuration file, the plans written
+before each experiment (\texttt{docs/}), a report file for every run (\texttt{reports/}), 43 unit tests and the demo
+app (\texttt{app/gradio\_app.py}). The trained demo model is attached to the repository's v1.0 release. Development happened in a working copy without version control; the repository's commits recreate it in steps
+at the end of the project, and \texttt{agent\_log/} holds the dated record of the work.
+
+
+\clearpage
+\section{Agent Log}
+\label{sec:agentlog}
+
+\subsection{Tooling and division of work}
+
+\textbf{Tools.} One AI agent, Claude (Anthropic), used through the Claude app with a Linux code workspace (Python,
+shell, file tools). It wrote the code and unit tests, ran the local analyses, drafted the report, the slides and their
+figures, made the demo video, and kept the working notes. Training and evaluation ran on the NYU HPC cluster (A100 GPUs)
+with Ultralytics YOLO11; detection metrics come from pycocotools. The agent had no access to the cluster or to GitHub.
+
+\textbf{Division.} The two authors planned the project together and directed the agent: they chose the problem and the
+experiments, agreed each keep rule before its run, submitted and monitored every cluster job and resubmitted the
+cancelled ones, downloaded and unpacked the external dataset (the agent's shell could not reach its host), made all
+commits, and decided what went into the report and slides. Almost no code was written by hand; the hand work was
+running, inspecting, questioning and deciding.
+
+\textbf{Workflow.} We kept the agent away from anything that could quietly change a result. It never touched the
+cluster or the repository: it wrote job scripts and we ran them and pasted the logs back, so every number it saw came
+from a real run. Before each experiment it wrote a plan with the keep rule (\texttt{docs/}), and we agreed it before
+submitting the jobs; results were judged against the plan, not against what looked good afterwards. Every run wrote a
+report file (\texttt{reports/}), and claims in the report and slides had to point to one. The agent kept dated notes of
+decisions and of its own mistakes as they were found (\texttt{agent\_log/}), which is the source of this appendix.
+
+\subsection{Where the agent failed}
+
+\textbf{Bugs it introduced.}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \emph{Evaluation cap.} Its first pycocotools harness kept COCO's default of 100 detections per image; our trays
+hold more kernels, so mAP50 read 0.801 instead of 0.812 and healthy AP 0.868 instead of 0.971. A perfect prediction on
+a 150-kernel image scored 0.663. Caught because the two metric libraries disagreed; fixed and kept as a regression test.
+\item \emph{Its own fix broke another number.} After raising the cap, mAP50--95 printed $-1.000$, because the summary
+routine looks up the old setting. Now computed directly from the precision array, with a test.
+\item \emph{Merged classes.} An early class map merged damaged and discoloured kernels, which the grading standard
+treats as separate defects with different limits. Caught when checking the map against the schedule; now a unit test.
+\item \emph{Resume would have failed.} The training script looked for checkpoints in a different folder from the one
+Ultralytics wrote to, so a cancelled job would have restarted from scratch. Found in the smoke-test output.
+\item \emph{Unlabelled images as background.} 222 of 994 images have no labels, many of them trays full of kernels;
+by default these would have taught the detector that kernels are background. Found by looking at one example of each
+series; they are now dropped.
+\item Smaller ones: a checkpoint every epoch (100 files), a config re-read on every call (minutes instead of seconds),
+and a float-equality comparison in one of its own tests.
+\end{itemize}
+
+\textbf{Approaches it got wrong.}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \emph{A fixed confidence threshold.} It recommended a default threshold of 0.5 from the held-out split alone. On
+real phone photos the verdict changed with the threshold on every photo; this is why the REVIEW state exists.
+\item \emph{Grading rule.} It carried over a rule giving fungus its own zero limit; IS~16518 counts mould under damaged
+grains. Changed after reading the standard; no verdict in our data changes, so only field photos can test it.
+\item \emph{Outside photos with coarse labels.} Its plan to add 1,000 external photos turned 623 of 642 ``unhealthy''
+labels into ``damaged'' by fallback; wrongly failed test trays went from 10\% to 33\%. Rejected by the keep rule.
+\item \emph{Building before checking.} It built a second-stage classifier and a class map for a public dataset before
+the data had been checked; the map was a guess, and the stage was never evaluated on real data.
+\item \emph{Counting.} Its segmentation found 144 regions on a tray of about 350 kernels; it then counted two copies of
+one photo as different plates (the 62 files are about 35 photos).
+\end{itemize}
+
+\textbf{Things it asserted confidently that were false.}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \emph{``82 leaking pairs.''} It reported 27 identical plus 55 near-duplicate photo pairs across the original
+splits. Viewing all 55 side by side, only 3 are re-shots of one tray; the rest are false matches on plain backgrounds.
+The leak is real (27 identical pairs, 24 of 27 capture sessions on both sides), but the first figure was wrong.
+\item \emph{The cause of a metric gap.} It attributed the remaining 0.812 vs 0.836 mAP50 gap to the NMS setting. We
+re-scored with the other setting: no change. The gap is still unexplained.
+\item \emph{Held-out demo photos.} The first demo video's PASS and FAIL trays came from the dataset's own ``test''
+folder and were asserted to be unseen; both were in our training split. Caught by checking them against the split
+file; the video was re-recorded with held-out trays.
+\item \emph{Wording.} Drafts said the leaky and grouped runs ``look identical'', claimed a photo-resolution effect we
+had not measured, and used a bar chart with a cut-off axis. All corrected before submission.
+\end{itemize}
+
+\subsection{What we diagnosed by hand, and how we know it works}
+
+\textbf{Found by us.} Trying the demo ourselves, a close-up of about 40 large kernels got boxes on only 4; the detector
+fails at that scale, so the app now warns below 100 kernels. Cluster problems (nodes that never started, jobs
+cancelled by the system, one evaluation needing four attempts) were diagnosed from the scheduler logs and handled with
+shorter, resumable jobs. We repeatedly asked the agent to justify a claim against the files before accepting it; several
+of the corrections above started that way.
+
+\textbf{Verification.}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \emph{Independent metric.} Detection is scored with pycocotools, not the training library's own validator, and
+a perfect-prediction test pins the harness.
+\item \emph{Unit tests.} 43 tests cover the class map, the FAQ and IS~16518 limits, the grading arithmetic and the
+REVIEW rule. The limits were checked against the published FCI/WDRA schedule and the IS~16518:2018 text.
+\item \emph{Variance and order.} Every configuration ran with three seeds and is reported as mean $\pm$ SD. The demo
+model was fixed before any test number was read, and each keep rule was written before its run (\texttt{docs/}).
+\item \emph{Measuring the leak.} We retrained the same recipe on the original split instead of only arguing it was
+leaky: 0.940 vs 0.735 mAP50.
+\item \emph{Outside data.} 300 photos from an independent public dataset, with the sampling plan written before
+inference; this exposed the seed dependence (73\% vs 91\% of kernels found) that our own test split could not show.
+\item \emph{Looking.} We viewed the near-duplicate pairs, examples of every unlabelled series, the demo photos against
+the split file, and the detector's boxes on the phone photos.
+\item \emph{The report.} Each number was traced to its report file, and each reference checked online.
+\end{itemize}
+
+\textbf{What remains unverified.} There are no human-labelled field photos: the reference counts on the four phone
+photos were made by the agent and are not ground truth. The 0.812 vs 0.836 gap is unexplained. Accuracy near the grade
+limits rests on only 9 test trays.
+
+\textbf{What we learned about where it breaks.} The agent was fast and mostly right on well-specified code, but it
+failed in four recurring places: library defaults in evaluation code, plausible explanations offered without a test,
+automated audit outputs reported as findings, and where a file came from (which split, which copy). Each was caught by
+a second, independent check: another library, a test, our own eyes, or a file it had not looked at.
+
+\end{document}
