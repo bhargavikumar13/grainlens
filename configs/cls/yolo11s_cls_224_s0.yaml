@@ -1,0 +1,18 @@
+# Kernel-crop classifier on our own labeled kernels (group-aware split from the detector dataset).
+model: yolo11s-cls.pt      # AGPL-3.0 (ultralytics)
+data: data/crops
+imgsz: 224
+epochs: 60
+batch: 128
+seed: 0
+patience: 15
+workers: 8
+project: runs
+name: cls_yolo11s_224_s0
+augment:
+  hsv_h: 0.02
+  hsv_s: 0.5
+  hsv_v: 0.4
+  flipud: 0.5
+  fliplr: 0.5
+  degrees: 180
