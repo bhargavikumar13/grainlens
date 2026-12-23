@@ -1,0 +1,995 @@
+path,orig_name,group_id,split,original_split
+test/1_jpg.rf.4VjWo2l7qkFw8DuDULRc.jpg,1,55,test,test
+test/20220601_115323_jpg.rf.5NIqjWefITv0T4LQXcCJ.jpg,20220601_115323,56,test,test
+test/20220601_120018_jpg.rf.0u7J8BvG3D4k3GDni1X0.jpg,20220601_120018,9,valid,test
+test/20220601_120858_jpg.rf.1gPgi4sOi9MokcLODBDe.jpg,20220601_120858,9,valid,test
+test/20220601_123328_jpg.rf.e0ERagfEHaIIkQyg964P.jpg,20220601_123328,57,test,test
+test/20220601_124708_jpg.rf.CMMndeiPshpZfd7eIvDM.jpg,20220601_124708,13,train,test
+test/20220601_124730_jpg.rf.Eas0uzKo1eK4U9WDLzd6.jpg,20220601_124730,13,train,test
+test/20220601_125045_jpg.rf.iCPUmELrdjTt8GeHxLTW.jpg,20220601_125045,13,train,test
+test/20220601_125127_jpg.rf.EadcHf1iELsYqo5Xnxoq.jpg,20220601_125127,13,train,test
+test/20220601_151734_jpg.rf.erHYRseAgDp6ZP2cbqo0.jpg,20220601_151734,1,train,test
+test/20220601_152218_jpg.rf.2J9TUdHYrP9Xlnp09oZR.jpg,20220601_152218,1,train,test
+test/20220601_152724_jpg.rf.fMYhMDF9wMrcmYHKYQHl.jpg,20220601_152724,16,train,test
+test/20220601_153011_jpg.rf.xvlgngsGzqDbccaQkiqv.jpg,20220601_153011,16,train,test
+test/20220601_153118_jpg.rf.7Eqj8VpEbfcfgUdlNEzz.jpg,20220601_153118,16,train,test
+test/20220601_153200_jpg.rf.6ftjxfExVvSseGsq3liZ.jpg,20220601_153200,16,train,test
+test/20220720_151205_jpg.rf.kRoMIAdDdSbYN40bxCIR.jpg,20220720_151205,21,test,test
+test/20220720_151812_jpg.rf.VkdNWzFNRq3xwuIJ1i9t.jpg,20220720_151812,21,test,test
+test/20220720_154525_jpg.rf.gu2H86ZLmmhIvd9GH8dF.jpg,20220720_154525,17,train,test
+test/20220720_154640_jpg.rf.eUivWAaxlSqtfido4XLq.jpg,20220720_154640,17,train,test
+test/20220720_154649_jpg.rf.MSo24Pr4fpk1Ha7R0dYf.jpg,20220720_154649,17,train,test
+test/20220720_154742_jpg.rf.0fvTiO4o0RA4youwqxyf.jpg,20220720_154742,17,train,test
+test/20220720_163106_jpg.rf.U7pxC92vQiAssWToSKWR.jpg,20220720_163106,0,train,test
+test/20220818_153051-jpg_jpg.rf.55Bn3nzFdxTWK6keebjZ.jpg,20220818_153051-jpg,0,train,test
+test/22_jpg.rf.B4pWYaTQMmyT3yoqQyrm.jpg,22,58,test,test
+test/24_jpg.rf.k9B9wGCt5PRGOdaPxkYS.jpg,24,41,test,test
+test/26_jpg.rf.fJzP1pyIHykmrtu4aqZb.jpg,26,59,test,test
+test/DSC_0069_JPG_jpg.rf.yuH3jqe5oF0XjkZkJR03.jpg,DSC_0069_JPG,6,valid,test
+test/DSC_0073_JPG_jpg.rf.voooZqvrdwM2vw6zhBvN.jpg,DSC_0073_JPG,6,valid,test
+test/IMG_20220502_155756_jpg.rf.yUCAhVnkxAniTCP6pMf2.jpg,IMG_20220502_155756,47,valid,test
+test/IMG_20220502_160820_jpg.rf.54GXpXjxypWwDEA5ngja.jpg,IMG_20220502_160820,60,train,test
+test/IMG_20220601_110218_jpg.rf.pS51mjHswkJqGnbob5mR.jpg,IMG_20220601_110218,0,train,test
+test/IMG_20220601_110953_jpg.rf.0VXrPCKvxvyVTEBvwwVN.jpg,IMG_20220601_110953,0,train,test
+test/IMG_20220601_111140_jpg.rf.4TCIaS7Xd6f5RGIRO6r3.jpg,IMG_20220601_111140,0,train,test
+test/IMG_20220601_112424_jpg.rf.55yRHHCGrshIUwNnXJXx.jpg,IMG_20220601_112424,0,train,test
+test/IMG_20220601_112508_jpg.rf.Sp8V4K3aQqe1nsvJlgLg.jpg,IMG_20220601_112508,0,train,test
+test/IMG_20220601_113419_jpg.rf.SEdEd4gU9LeFrFXH29N7.jpg,IMG_20220601_113419,0,train,test
+test/IMG_20220601_113721_jpg.rf.DQke6E7uOmgKvwcejrjz.jpg,IMG_20220601_113721,0,train,test
+test/IMG_20220601_125823_jpg.rf.4Egqcxh223pQftkN7c8h.jpg,IMG_20220601_125823,13,train,test
+test/IMG_20220601_125908_jpg.rf.jgupC3ThfStftKrsxAfQ.jpg,IMG_20220601_125908,13,train,test
+test/IMG_20220601_145947_jpg.rf.4BLH2NBT6NFnitBzKGWy.jpg,IMG_20220601_145947,1,train,test
+test/IMG_20220601_150545_jpg.rf.4sVKFQ59hZy7aj59gleU.jpg,IMG_20220601_150545,1,train,test
+test/IMG_20220601_151410_jpg.rf.E7raTAIH3CbeqU6sL2Py.jpg,IMG_20220601_151410,1,train,test
+test/IMG_20220720_143843_jpg.rf.Oaww2RipAcrKITzY6ZzJ.jpg,IMG_20220720_143843,0,train,test
+test/IMG_20220720_144021_jpg.rf.lHDLBcHSdZ7KXFjjHwDx.jpg,IMG_20220720_144021,0,train,test
+test/IMG_20220720_144125_jpg.rf.IDluchTVI6ysbEmaQQIB.jpg,IMG_20220720_144125,0,train,test
+test/IMG_20220720_144338_jpg.rf.554SwdM9VSZtpIu4qIS8.jpg,IMG_20220720_144338,0,train,test
+test/IMG_20220720_144708_jpg.rf.oQaJ4QSOkgSZUkPjjsbD.jpg,IMG_20220720_144708,0,train,test
+test/IMG_20220720_144743_jpg.rf.aIl3p7y7kIdUdBdDnxgx.jpg,IMG_20220720_144743,0,train,test
+test/IMG_20220720_144857_jpg.rf.xD94ghXMbauf2YEboz90.jpg,IMG_20220720_144857,0,train,test
+test/IMG_20220720_144924_jpg.rf.II0NNr7hTNRpdW8NqkqS.jpg,IMG_20220720_144924,0,train,test
+test/IMG_20220720_163627_jpg.rf.78Q0m6T3Cu415iynYu9c.jpg,IMG_20220720_163627,0,train,test
+test/IMG_20220720_163818_jpg.rf.U9ClyNnV2ePGxbzw5X1L.jpg,IMG_20220720_163818,0,train,test
+test/IMG_5168_JPG_jpg.rf.cfFys8BVIKci5pKQBx5k.jpg,IMG_5168_JPG,7,train,test
+test/IMG_5185_JPG_jpg.rf.ygG2LrMDuNKMwD1BYTJ2.jpg,IMG_5185_JPG,7,train,test
+test/IMG_5219_JPG_jpg.rf.8VEsQalWs3HXDMZJlF8J.jpg,IMG_5219_JPG,32,valid,test
+test/IMG_5240_JPG_jpg.rf.f6rznpWvRtYWoPBjvgHx.jpg,IMG_5240_JPG,4,train,test
+test/IMG_5250_JPG_jpg.rf.pR4taqzAsYEwgTbhWAnY.jpg,IMG_5250_JPG,4,train,test
+test/IMG_5254_JPG_jpg.rf.jk3ERtswcw5DBZg7n832.jpg,IMG_5254_JPG,4,train,test
+test/IMG_5260_JPG_jpg.rf.qgw3iibM3wCr9NYBPbva.jpg,IMG_5260_JPG,4,train,test
+test/IMG_5272_JPG_jpg.rf.UANPrPXgLfkxCNcgXBia.jpg,IMG_5272_JPG,4,train,test
+test/IMG_5278_JPG_jpg.rf.56KAvSxvYkX4B2EBzo1K.jpg,IMG_5278_JPG,4,train,test
+test/IMG_5330_JPG_jpg.rf.FYMyZ1iVFIlatqkrH5Pu.jpg,IMG_5330_JPG,25,test,test
+test/IMG_5334_JPG_jpg.rf.dlO4wHApOAQUraaBPIuC.jpg,IMG_5334_JPG,25,test,test
+test/IMG_5342_JPG_jpg.rf.289rI6q5xJdxxSov3NLx.jpg,IMG_5342_JPG,19,test,test
+test/IMG_6094_JPG_jpg.rf.bqsCMMmG2F3JOZnmbR7g.jpg,IMG_6094_JPG,48,train,test
+test/IMG_6171_JPG_jpg.rf.9FwplMr6fo4nRNtDPtrk.jpg,IMG_6171_JPG,8,train,test
+test/IMG_6172_JPG_jpg.rf.4addZQsIKw6vAs8ZFk26.jpg,IMG_6172_JPG,8,train,test
+test/IMG_6183_JPG_jpg.rf.CV5eEE5kqrnw3yOYrcVG.jpg,IMG_6183_JPG,8,train,test
+test/IMG_6186_JPG_jpg.rf.7mtAW6IHp07XmXCVXI8g.jpg,IMG_6186_JPG,8,train,test
+test/IMG_6187_JPG_jpg.rf.4vDBdnsdddtryNiWd1qF.jpg,IMG_6187_JPG,8,train,test
+test/IMG_6193_JPG_jpg.rf.gkIy70LZdgRVFZA7R6LL.jpg,IMG_6193_JPG,8,train,test
+test/IMG_6194_JPG_jpg.rf.sJIUeAGMO1VUtvUDTlSI.jpg,IMG_6194_JPG,8,train,test
+test/IMG_6217_JPG_jpg.rf.rx8jL6GZCKSR68Qh6Tgj.jpg,IMG_6217_JPG,20,train,test
+test/IMG_6219_JPG_jpg.rf.qs8bNHTfwQi1u0xPU3JT.jpg,IMG_6219_JPG,20,train,test
+test/IMG_6542-JPG_jpg.rf.3qedgWjZLoDgeWJxnnYh.jpg,IMG_6542-JPG,42,train,test
+test/S20211220_0010_jpg.rf.59IuSaghnaRpgrHnZIXA.jpg,S20211220_0010,5,train,test
+test/c_jpg.rf.4ne3VsKLLFvDQBN6Kv4f.jpg,c,61,test,test
+test/dal 32_jpg.rf.7fQa9qpMiybROUmAGP8G.jpg,dal 32,14,valid,test
+test/dal 33_jpg.rf.yWhgjORCyNtT77A1aZjz.jpg,dal 33,14,valid,test
+test/dal 43_jpg.rf.5PKpsniklWcqJ0Dp1U2t.jpg,dal 43,14,valid,test
+test/f_jpeg.rf.ux0565e3fl7oupxZXody.jpeg,f,62,test,test
+test/fusarium 11_jpg.rf.Fz4iuT3z9at4kL3nWD5v.jpg,fusarium 11,2,train,test
+test/fusarium 1_jpg.rf.mMX6Bi6GUOZjbfavsuQO.jpg,fusarium 1,2,train,test
+test/fusarium 2_jpg.rf.k3r8fnG9hzjEFZarsv7c.jpg,fusarium 2,2,train,test
+test/fusarium 40_jpg.rf.VBt3b5R6VX1DyiuVZGOV.jpg,fusarium 40,2,train,test
+test/fusarium2_jpg.rf.0OHWzlLcB4ju7thER6F3.jpg,fusarium2,2,train,test
+test/fusarium5_jpg.rf.723hN5TP6wDbM5JLsrDa.jpg,fusarium5,2,train,test
+test/fusarium7_jpg.rf.jQw13qvaEfJb9h6Zt9Pj.jpg,fusarium7,2,train,test
+test/g_jpg.rf.67HCOQMVXNJLm4RA8XKH.jpg,g,63,test,test
+test/h_jpg.rf.sEA4qDyDH9l5XFh8ggux.jpg,h,64,test,test
+test/healthy 27_jpg.rf.un5ub5AsA8UeQf985zyt.jpg,healthy 27,3,train,test
+test/healthy 29_jpg.rf.wapFwvyw4eeYQgU7JBcU.jpg,healthy 29,3,train,test
+test/healthy19_jpg.rf.FLzThEiPUfTKpJnyJKlA.jpg,healthy19,3,train,test
+test/i_jpg.rf.JfAWzOGBwqtBpH8C58Fb.jpg,i,65,test,test
+test/in_20220425-051953807312_jpg.rf.4v92mC1XTaeegKA0yIRp.jpg,in_20220425-051953807312,33,valid,test
+test/in_20220425-053103814675_jpg.rf.4C7t0pILpPIHlzoA3nvW.jpg,in_20220425-053103814675,43,test,test
+test/in_20220427-084805354897_jpg.rf.445z1BIrE7jrmTQD2glX.jpg,in_20220427-084805354897,0,train,test
+test/pulses 34_jpg.rf.edyVgRP6sE8JDvP1r9Da.jpg,pulses 34,11,valid,test
+test/pulses 42_jpg.rf.E9ZGTqRYXQG5r0G7keZB.jpg,pulses 42,11,valid,test
+train/10_jpg.rf.uD1xy0d8kYynDQe01JNm.jpg,10,66,valid,train
+train/11_jpg.rf.cgjpMpWsV6vKFtuglFSF.jpg,11,67,test,train
+train/13_jpg.rf.YcvNlBS21dfOYPMT8ky2.jpg,13,68,valid,train
+train/14_jpg.rf.9xJjZuvC3zTaXmb18O6r.jpg,14,69,train,train
+train/16_jpg.rf.ajWe3wAcE5ddsdSWSgWT.jpg,16,70,train,train
+train/17_jpg.rf.uvYlXTbqsfXJlU6KCtCY.jpg,17,71,train,train
+train/19_jpg.rf.DGZVYyup7MpKmkEKEAGD.jpg,19,72,test,train
+train/20220510_102518_jpg.rf.j0lkg2SdR357R4C04S4G.jpg,20220510_102518,22,test,train
+train/20220510_102718_jpg.rf.Fh5A9j4kFXlvkw5J60II.jpg,20220510_102718,22,test,train
+train/20220510_103345_jpg.rf.lImp81S94q0YnHtUHo6X.jpg,20220510_103345,22,test,train
+train/20220510_103646_jpg.rf.hWiZML8P1gu3Ki6YBO5H.jpg,20220510_103646,22,test,train
+train/20220510_103739_jpg.rf.aZfc95x1R5eoNSbtER6v.jpg,20220510_103739,22,test,train
+train/20220510_103808_jpg.rf.MhGUUnghHGykQaR75uo6.jpg,20220510_103808,22,test,train
+train/20220510_104908_jpg.rf.dJTSOsOXffkylmMqB0Lk.jpg,20220510_104908,26,train,train
+train/20220510_104909_jpg.rf.lYhhUBpxDLUT7yq5yQNz.jpg,20220510_104909,26,train,train
+train/20220510_104933_jpg.rf.iZVZ0BWjFaG9KAPrmoFb.jpg,20220510_104933,26,train,train
+train/20220510_105050_jpg.rf.vhMn1m2oEkmllJTGW8iu.jpg,20220510_105050,26,train,train
+train/20220510_105127_jpg.rf.dONv19lHtF8wSaOoGYVI.jpg,20220510_105127,26,train,train
+train/20220510_105143_jpg.rf.qQlAkXWJ3PHlqYz8zsgj.jpg,20220510_105143,26,train,train
+train/20220510_110714_jpg.rf.DpSmS5yf4T9ujTB04E1Q.jpg,20220510_110714,34,test,train
+train/20220510_111052_jpg.rf.P2A4rm2YvKfVaMzLCZWt.jpg,20220510_111052,34,test,train
+train/20220510_111114_jpg.rf.ZvtUj0AyrsCJt1R2IcuZ.jpg,20220510_111114,34,test,train
+train/20220510_111132_jpg.rf.7wXKvryRJLiXmla8wO5m.jpg,20220510_111132,34,test,train
+train/20220601_115844_jpg.rf.LgjatAxOST2R3AVxJyjz.jpg,20220601_115844,9,valid,train
+train/20220601_120018_jpg.rf.X5o7bBG9q2L2mfuShs3Q.jpg,20220601_120018,9,valid,train
+train/20220601_120225_jpg.rf.c9pd7rPMqgBdIR4CZwiU.jpg,20220601_120225,9,valid,train
+train/20220601_120444_jpg.rf.fh2sWM96GSWc6v3oMxnh.jpg,20220601_120444,9,valid,train
+train/20220601_120600_jpg.rf.v1CYUEwT4rWN4al7uoRW.jpg,20220601_120600,9,valid,train
+train/20220601_120731_jpg.rf.nRVIn1Nd2QQhLhL0yI9k.jpg,20220601_120731,9,valid,train
+train/20220601_120858_jpg.rf.veWJjJxWmeku9Xxus5wC.jpg,20220601_120858,9,valid,train
+train/20220601_121004_jpg.rf.Yxf3Kkc9k7r6JSPdZge7.jpg,20220601_121004,9,valid,train
+train/20220601_121050_jpg.rf.fQwKN2NhXg5DVpybIElF.jpg,20220601_121050,9,valid,train
+train/20220601_121358_jpg.rf.Yz5QdJJB5h60nGo76G1P.jpg,20220601_121358,9,valid,train
+train/20220601_121801_jpg.rf.Rx8Q0ew96u4h2DDfAomQ.jpg,20220601_121801,9,valid,train
+train/20220601_125107_jpg.rf.bJbd4tP7A2tiV6nNHlIk.jpg,20220601_125107,13,train,train
+train/20220601_125206_jpg.rf.oWVGmX535cDk0KAN3RoR.jpg,20220601_125206,13,train,train
+train/20220601_125303_jpg.rf.DbR6TWMQR6kzUzdePgVN.jpg,20220601_125303,13,train,train
+train/20220601_125327_jpg.rf.jcv8dGJqNStaW7Brfflh.jpg,20220601_125327,13,train,train
+train/20220601_151817_jpg.rf.p7gkQUFVUugSfZ7fhKPi.jpg,20220601_151817,1,train,train
+train/20220601_151856_jpg.rf.nQu9CRmUrLakyRcQWEJo.jpg,20220601_151856,1,train,train
+train/20220601_152044_jpg.rf.fO5m02zO4N8gnivRAybx.jpg,20220601_152044,1,train,train
+train/20220601_152124_jpg.rf.Kxw2LtSeIF4C0tYKKoXx.jpg,20220601_152124,1,train,train
+train/20220601_152157_jpg.rf.l90xSr0MT5K0e8bund9Y.jpg,20220601_152157,1,train,train
+train/20220601_152218_jpg.rf.uerb3LqEaFxHNcdAk9Ep.jpg,20220601_152218,1,train,train
+train/20220601_153048_jpg.rf.phmzQltU7WWyMUSTZxfA.jpg,20220601_153048,16,train,train
+train/20220601_153104_jpg.rf.MPyAS00X058HLW055GFj.jpg,20220601_153104,16,train,train
+train/20220601_153118_jpg.rf.LXjhdrTA690IQrhFFadt.jpg,20220601_153118,16,train,train
+train/20220601_153133_jpg.rf.plsNhr2cwqqeCD15fDJp.jpg,20220601_153133,16,train,train
+train/20220601_153227_jpg.rf.bmw4RiLYziONwjUyM2wF.jpg,20220601_153227,16,train,train
+train/20220601_153255_jpg.rf.sFGGFbrKRG47S7X0g6ui.jpg,20220601_153255,16,train,train
+train/20220715_173604_jpg.rf.DOXJ5aLlV9yGGIZdEZG4.jpg,20220715_173604,73,valid,train
+train/20220716_110748_jpg.rf.XQF4N25B4cf0M2DHXy8J.jpg,20220716_110748,44,train,train
+train/20220716_110802_jpg.rf.Mkb2226OrbopZA9phnUd.jpg,20220716_110802,44,train,train
+train/20220720_151259_jpg.rf.BPlOMWw9e6IhDqBKRBAl.jpg,20220720_151259,21,test,train
+train/20220720_151334_jpg.rf.tcysPeNwHybhoBTEOaeR.jpg,20220720_151334,21,test,train
+train/20220720_151405_jpg.rf.AVnjes7ZxCoRNuXf4FRP.jpg,20220720_151405,21,test,train
+train/20220720_151614_jpg.rf.8Vkj4tFdorbTZDUfWITB.jpg,20220720_151614,21,test,train
+train/20220720_151633_jpg.rf.7BYcJQQRjO6EUMMBLZ0H.jpg,20220720_151633,21,test,train
+train/20220720_151739_jpg.rf.kveIhH42lsVqqQOIdGOM.jpg,20220720_151739,21,test,train
+train/20220720_153717_jpg.rf.WNyztsFfNN7YMlPgqfX5.jpg,20220720_153717,17,train,train
+train/20220720_153757_jpg.rf.AGIc3V4q6Dwiee1nBlW2.jpg,20220720_153757,17,train,train
+train/20220720_153817_jpg.rf.k5CQtqKAsyqo6ljvSfZk.jpg,20220720_153817,17,train,train
+train/20220720_154255_jpg.rf.CKiN7SFcIvLdi7q6iqqJ.jpg,20220720_154255,17,train,train
+train/20220720_154313_jpg.rf.7Gu3RVvAvmolNQ7sZIvs.jpg,20220720_154313,17,train,train
+train/20220720_154325_jpg.rf.pqOqtb1wyCHg13mgtJ7z.jpg,20220720_154325,17,train,train
+train/20220720_154339_jpg.rf.cKXrhvJIDwMisRkzC7L3.jpg,20220720_154339,17,train,train
+train/20220720_154710_jpg.rf.VrYJCpSlmTmCQrwFvHVA.jpg,20220720_154710,17,train,train
+train/20220720_163001_jpg.rf.X34HcOwGfdbX0TdWJWxh.jpg,20220720_163001,0,train,train
+train/20220720_163012_jpg.rf.QEldhQggVMjv43gplra7.jpg,20220720_163012,0,train,train
+train/20220720_163050_jpg.rf.sl24QE2xwZZvCVGBs0eS.jpg,20220720_163050,0,train,train
+train/20220720_163117_jpg.rf.deRFrHuXbOCNi9sEVO7d.jpg,20220720_163117,0,train,train
+train/20220720_163138_jpg.rf.kaWEYNBgsXTuQDAwWG9a.jpg,20220720_163138,0,train,train
+train/20220720_163200_jpg.rf.NS93ZNPJKneqgjZS57i5.jpg,20220720_163200,0,train,train
+train/20220720_163212_jpg.rf.yKJxENKk6iYYN1bm9Dzs.jpg,20220720_163212,0,train,train
+train/20220720_163225_jpg.rf.rn95xwgbInapGY68chQZ.jpg,20220720_163225,0,train,train
+train/20220720_163237_jpg.rf.7Ya66c8sJXMF2U3kGNQn.jpg,20220720_163237,0,train,train
+train/20220720_163258_jpg.rf.eOVlXiCm37aIgMRvRe9R.jpg,20220720_163258,0,train,train
+train/20220720_163326_jpg.rf.DRxeRxCPZuchgykWkycR.jpg,20220720_163326,0,train,train
+train/20220720_163340_jpg.rf.O9jiTS9XYJm8Ib6cJwFK.jpg,20220720_163340,0,train,train
+train/20220818_143644-jpg_jpg.rf.nAfqVEyo172NntUGHrOZ.jpg,20220818_143644-jpg,0,train,train
+train/20220818_143651-jpg_jpg.rf.ti9khw3OrT4TAoLFvgFM.jpg,20220818_143651-jpg,0,train,train
+train/20220818_143658-jpg_jpg.rf.MYHHwBNSI548sDBQOsOX.jpg,20220818_143658-jpg,0,train,train
+train/20220818_143703-jpg_jpg.rf.o1mAKd7QaNOfDy21oTVp.jpg,20220818_143703-jpg,0,train,train
+train/20220818_143710-jpg_jpg.rf.P18E0GkBtZWan9meIFdl.jpg,20220818_143710-jpg,0,train,train
+train/20220818_143921-jpg_jpg.rf.TMuOwrIe3BpnqrkMSiZi.jpg,20220818_143921-jpg,0,train,train
+train/20220818_143940-jpg_jpg.rf.kb5Lk9GkgtdrJnl8TwQJ.jpg,20220818_143940-jpg,0,train,train
+train/20220818_144007-jpg_jpg.rf.UGEr8JGSvrJSZ9MyCpEU.jpg,20220818_144007-jpg,0,train,train
+train/20220818_150100-jpg_jpg.rf.MdITJ5zFMYvDrLmMzhAv.jpg,20220818_150100-jpg,28,test,train
+train/20220818_150107-jpg_jpg.rf.EhQYQnUSsxyyzA7aElM7.jpg,20220818_150107-jpg,28,test,train
+train/20220818_150121-jpg_jpg.rf.Ox8fpvsey4NlnKKr1zuw.jpg,20220818_150121-jpg,28,test,train
+train/20220818_150415-jpg_jpg.rf.Yonu7xuNADQPHeOxetSL.jpg,20220818_150415-jpg,28,test,train
+train/20220818_150422-jpg_jpg.rf.soaqNfNgjPrtBHUecQ9a.jpg,20220818_150422-jpg,28,test,train
+train/20220818_152828-jpg_jpg.rf.k8U96tyVTRmj2CNOx9cX.jpg,20220818_152828-jpg,0,train,train
+train/20220818_152843-jpg_jpg.rf.bws5KBHTrTRut2Ft9XZX.jpg,20220818_152843-jpg,0,train,train
+train/20220818_152856-jpg_jpg.rf.fqRctnmCc30VMwE78TVr.jpg,20220818_152856-jpg,0,train,train
+train/20220818_153046-jpg_jpg.rf.U9KKuTUHeaQDOXBmWaYH.jpg,20220818_153046-jpg,0,train,train
+train/20220818_153058-jpg_jpg.rf.Jw3iGP6j66S38fRjfZi6.jpg,20220818_153058-jpg,0,train,train
+train/20_jpg.rf.QVWmn72eWOUht4UVOg5s.jpg,20,41,test,train
+train/21_jpg.rf.M9zcKdeKl9h2jOJIiT3c.jpg,21,74,test,train
+train/27_jpg.rf.QsSbKrGfRJLOKQmxuZHw.jpg,27,75,test,train
+train/28_jpg.rf.uxmImwU8gR0J70eLcAce.jpg,28,41,test,train
+train/29_jpg.rf.qXUNdJvGstUA3BYdl8eF.jpg,29,76,test,train
+train/2_jpg.rf.D7LYlOqRK4QRk6QhCoMi.jpg,2,77,test,train
+train/30_jpg.rf.MHTE12zbR9FIJIh9RSZ0.jpg,30,78,test,train
+train/3_jpg.rf.9NTRLGvr8kGsndJcDxgi.jpg,3,79,test,train
+train/4_jpg.rf.chgYoVORZQxuIov39e1g.jpg,4,80,test,train
+train/5_jpg.rf.yaJtzoHFjnxns6QDd6SP.jpg,5,81,test,train
+train/7_jpg.rf.MHEVRMXCCSFYon3kQnrG.jpg,7,82,test,train
+train/8_jpg.rf.OYi3c9xhbtKpvIHjHLY5.jpg,8,83,train,train
+train/DSC_0056_JPG.rf.gLtjd8AvV1TAHwVTgURM.JPG,DSC_0056,49,test,train
+train/DSC_0058_JPG.rf.I1JSWV09y3iSNupePv5k.JPG,DSC_0058,49,test,train
+train/DSC_0061_JPG.rf.kxreBr2G3ECiZqww9Snp.JPG,DSC_0061,6,valid,train
+train/DSC_0062_JPG.rf.y3tqlJmheE7YwMtCFpQJ.JPG,DSC_0062,6,valid,train
+train/DSC_0064_JPG.rf.JdLi6UzSG0t6Iz3AdF9U.JPG,DSC_0064,6,valid,train
+train/DSC_0064_JPG.rf.bS89n9sbkF9LycIzHOkZ.JPG,DSC_0064,6,valid,train
+train/DSC_0064_JPG_jpg.rf.Qa7mbre8qWoZQXMM1CaI.jpg,DSC_0064_JPG,6,valid,train
+train/DSC_0064_JPG_jpg.rf.s6ooEMSVhCrPEVWS8QCp.jpg,DSC_0064_JPG,6,valid,train
+train/DSC_0065_JPG.rf.BbM53ac49IGKiRwaIr8e.JPG,DSC_0065,6,valid,train
+train/DSC_0065_JPG.rf.F9MkT0sxVyh39fzev0qY.JPG,DSC_0065,6,valid,train
+train/DSC_0065_JPG.rf.HexrL1VlogHtzZYdc5Ii.JPG,DSC_0065,6,valid,train
+train/DSC_0065_JPG.rf.zsom73e1RaOfVmXvX4WP.JPG,DSC_0065,6,valid,train
+train/DSC_0065_JPG_jpg.rf.8feLaK3XDpBFGHMv7NNh.jpg,DSC_0065_JPG,6,valid,train
+train/DSC_0066_JPG.rf.FAauwbdy2KdtMzrZCQxL.JPG,DSC_0066,6,valid,train
+train/DSC_0066_JPG.rf.dLzLeRVO1PjQI0g1kSRT.JPG,DSC_0066,6,valid,train
+train/DSC_0066_JPG_jpg.rf.Y1ExLZd38LboDVLJAdNY.jpg,DSC_0066_JPG,6,valid,train
+train/DSC_0067_JPG_jpg.rf.IpErwiRmFx9rEtzvUhbY.jpg,DSC_0067_JPG,6,valid,train
+train/DSC_0068_JPG.rf.GgGS8qeMloKmhzsW6cFH.JPG,DSC_0068,6,valid,train
+train/DSC_0068_JPG.rf.nq739iN0I5mLAyrD6oG3.JPG,DSC_0068,6,valid,train
+train/DSC_0068_JPG_jpg.rf.w4sbNmkerW0xs273qOyu.jpg,DSC_0068_JPG,6,valid,train
+train/DSC_0069_JPG.rf.MOhrwkSw9ribK3JmHGBz.JPG,DSC_0069,6,valid,train
+train/DSC_0069_JPG.rf.s1PAWylQ1fV3cx3CUn4Y.JPG,DSC_0069,6,valid,train
+train/DSC_0069_JPG.rf.uNvOpxm9GxcNljwxJ29K.JPG,DSC_0069,6,valid,train
+train/DSC_0071_JPG.rf.NM1erxbytBNFnInrpWs8.JPG,DSC_0071,6,valid,train
+train/DSC_0072_JPG.rf.kuteDSnf7BkrQqgkE3yS.JPG,DSC_0072,6,valid,train
+train/DSC_0072_JPG_jpg.rf.HI4TeJfIuB3NG6s8tmDk.jpg,DSC_0072_JPG,6,valid,train
+train/DSC_0073_JPG.rf.Eyz3ittH9jywiOR2MEcx.JPG,DSC_0073,6,valid,train
+train/DSC_0073_JPG.rf.J0RcPz1zqfQ7bL7Frr75.JPG,DSC_0073,6,valid,train
+train/IMG_20220502_154147_jpg.rf.VDHzVjNAdk5yT3exwqpT.jpg,IMG_20220502_154147,84,train,train
+train/IMG_20220502_154850_jpg.rf.w67jiwqgyC8Xq1MKdOFu.jpg,IMG_20220502_154850,85,valid,train
+train/IMG_20220502_155454_jpg.rf.eMULbMUKP7xBhUah5eq9.jpg,IMG_20220502_155454,47,valid,train
+train/IMG_20220502_161510_jpg.rf.qOLSFpu6oL1Ix72yNPV3.jpg,IMG_20220502_161510,86,valid,train
+train/IMG_20220601_105018_jpg.rf.kdXIVV90xW6j7ZvitY0r.jpg,IMG_20220601_105018,0,train,train
+train/IMG_20220601_105058_jpg.rf.lvY6Hb0lvRZGVzlnNV5v.jpg,IMG_20220601_105058,0,train,train
+train/IMG_20220601_105307_jpg.rf.718CB1QH2rENYP0O98hY.jpg,IMG_20220601_105307,0,train,train
+train/IMG_20220601_105343_jpg.rf.jiErqr3l0LHrTAh7fmv9.jpg,IMG_20220601_105343,0,train,train
+train/IMG_20220601_105507_jpg.rf.apLYYXDGsYflTNU1uxpl.jpg,IMG_20220601_105507,0,train,train
+train/IMG_20220601_105540_jpg.rf.5i8oLIwbXVqRoo6Fv6vM.jpg,IMG_20220601_105540,0,train,train
+train/IMG_20220601_105540_jpg.rf.oRMqfDK4bjqFuzFSfT94.jpg,IMG_20220601_105540,0,train,train
+train/IMG_20220601_105625_jpg.rf.mg0ANcAZjsUdVxd0JIC0.jpg,IMG_20220601_105625,0,train,train
+train/IMG_20220601_105740_jpg.rf.N7AM135qekiPr2At8tGG.jpg,IMG_20220601_105740,0,train,train
+train/IMG_20220601_105909_jpg.rf.aMMD5foqKnfU2PQtRuHd.jpg,IMG_20220601_105909,0,train,train
+train/IMG_20220601_110030_jpg.rf.RKCnto5nj8OwnICrOKDC.jpg,IMG_20220601_110030,0,train,train
+train/IMG_20220601_110111_jpg.rf.T2Lsfb8d9339Acfdb3M3.jpg,IMG_20220601_110111,0,train,train
+train/IMG_20220601_110146_jpg.rf.vAuwStBqXXo1B9PN3bYn.jpg,IMG_20220601_110146,0,train,train
+train/IMG_20220601_110218_jpg.rf.FnW3ttcQZKPkVB9tPPNM.jpg,IMG_20220601_110218,0,train,train
+train/IMG_20220601_110355_jpg.rf.PdFaWSlcYivrluQdJuEp.jpg,IMG_20220601_110355,0,train,train
+train/IMG_20220601_110355_jpg.rf.RCEchqn2jej5K9AzCGlj.jpg,IMG_20220601_110355,0,train,train
+train/IMG_20220601_110426_jpg.rf.SEJDdHjdKthkG1IRNVQR.jpg,IMG_20220601_110426,0,train,train
+train/IMG_20220601_110551_jpg.rf.AEEBpWXgzQ8LP3T3IDMQ.jpg,IMG_20220601_110551,0,train,train
+train/IMG_20220601_110746_jpg.rf.YRknB444dhePFgBw3M6K.jpg,IMG_20220601_110746,0,train,train
+train/IMG_20220601_110818_jpg.rf.cm3AAcdPX8GUxDbATAPc.jpg,IMG_20220601_110818,0,train,train
+train/IMG_20220601_110818_jpg.rf.qJKnHGF87MoR86GVUobD.jpg,IMG_20220601_110818,0,train,train
+train/IMG_20220601_110849_jpg.rf.esg4VSH1Ltv8E38uMS2z.jpg,IMG_20220601_110849,0,train,train
+train/IMG_20220601_110917_jpg.rf.Er3KI1Ez7wHpL9chVRw8.jpg,IMG_20220601_110917,0,train,train
+train/IMG_20220601_110917_jpg.rf.mwiVYvTn4XZNfZq7Ua8c.jpg,IMG_20220601_110917,0,train,train
+train/IMG_20220601_111108_jpg.rf.aP1ebWhXRUnWPzx6BpOv.jpg,IMG_20220601_111108,0,train,train
+train/IMG_20220601_111220_jpg.rf.DoYPt0DJkFi684aXoQ9r.jpg,IMG_20220601_111220,0,train,train
+train/IMG_20220601_111302_jpg.rf.svmLy0oxhse8A9rZ2ZH7.jpg,IMG_20220601_111302,0,train,train
+train/IMG_20220601_111332_jpg.rf.HK18bSmQKJ3zEwQ8ons6.jpg,IMG_20220601_111332,0,train,train
+train/IMG_20220601_111413_jpg.rf.VEqJaYUYZXUPU0B05WFd.jpg,IMG_20220601_111413,0,train,train
+train/IMG_20220601_111521_jpg.rf.Fn7LGrxwurLfY4rc00UT.jpg,IMG_20220601_111521,0,train,train
+train/IMG_20220601_111615_jpg.rf.PJmUTvbYTLYI2QLruHyZ.jpg,IMG_20220601_111615,0,train,train
+train/IMG_20220601_111830_jpg.rf.RgNtgG5loTi9eyLrIKQm.jpg,IMG_20220601_111830,0,train,train
+train/IMG_20220601_111907_jpg.rf.pZy0ciXsO6Enw0KU9ttS.jpg,IMG_20220601_111907,0,train,train
+train/IMG_20220601_112015_jpg.rf.VNqx9gwp5xWk8PZJpKQ5.jpg,IMG_20220601_112015,0,train,train
+train/IMG_20220601_112051_jpg.rf.jDkgumfz6kBXJ5uxFGrs.jpg,IMG_20220601_112051,0,train,train
+train/IMG_20220601_112230_jpg.rf.ypf2a6rW2uAbXhpz2laE.jpg,IMG_20220601_112230,0,train,train
+train/IMG_20220601_112252_jpg.rf.g19OGpmlWGXUPOpzi6Lw.jpg,IMG_20220601_112252,0,train,train
+train/IMG_20220601_112540_jpg.rf.m8ZzaS6FgnzKcLJiS3Nt.jpg,IMG_20220601_112540,0,train,train
+train/IMG_20220601_112837_jpg.rf.CGNhRjEFkH9BmhrkaauR.jpg,IMG_20220601_112837,0,train,train
+train/IMG_20220601_112935_jpg.rf.Pn4uIgfZoqj7mZV0JN4K.jpg,IMG_20220601_112935,0,train,train
+train/IMG_20220601_113150_jpg.rf.lXW9k6XuW4DrIJvNvCQD.jpg,IMG_20220601_113150,0,train,train
+train/IMG_20220601_113212_jpg.rf.MODJDlaHE3gaj2WzboTE.jpg,IMG_20220601_113212,0,train,train
+train/IMG_20220601_113240_jpg.rf.tRNunxifOvH1bbm4zkcd.jpg,IMG_20220601_113240,0,train,train
+train/IMG_20220601_113357_jpg.rf.DPopGFVkumqwANMje3T5.jpg,IMG_20220601_113357,0,train,train
+train/IMG_20220601_113357_jpg.rf.qcB1zxxn8nyhOHr1RqML.jpg,IMG_20220601_113357,0,train,train
+train/IMG_20220601_113419_jpg.rf.wQz15WX1kozLFmQ6DW3x.jpg,IMG_20220601_113419,0,train,train
+train/IMG_20220601_113453_jpg.rf.DB32NyaQJBOx8tgtotQK.jpg,IMG_20220601_113453,0,train,train
+train/IMG_20220601_113453_jpg.rf.O0x6aemo6g3X27cIPukD.jpg,IMG_20220601_113453,0,train,train
+train/IMG_20220601_113513_jpg.rf.8NepBNP633TFKaoHujBd.jpg,IMG_20220601_113513,0,train,train
+train/IMG_20220601_113535_jpg.rf.7eMbefLoYHdDosGp5szz.jpg,IMG_20220601_113535,0,train,train
+train/IMG_20220601_113632_jpg.rf.mRo1iqlzOSbTWfMDc65f.jpg,IMG_20220601_113632,0,train,train
+train/IMG_20220601_113657_jpg.rf.6JzjyMPJkKvubztSAToi.jpg,IMG_20220601_113657,0,train,train
+train/IMG_20220601_113756_jpg.rf.aKIwyQywcU2dUyUp2YwY.jpg,IMG_20220601_113756,0,train,train
+train/IMG_20220601_125834_jpg.rf.MWM1UYqmHvgN4YiFWSmP.jpg,IMG_20220601_125834,13,train,train
+train/IMG_20220601_125840_jpg.rf.ek1hDAhSyKC7P5ZxfXOf.jpg,IMG_20220601_125840,13,train,train
+train/IMG_20220601_125925_jpg.rf.hWVcPM0Qo08CukYyeHpD.jpg,IMG_20220601_125925,13,train,train
+train/IMG_20220601_125942_jpg.rf.snGK0pf2v3OlxeZHzE11.jpg,IMG_20220601_125942,13,train,train
+train/IMG_20220601_125952_jpg.rf.NarkuepMOhPMtZuLqAkP.jpg,IMG_20220601_125952,13,train,train
+train/IMG_20220601_145734_jpg.rf.luMiqBMNQmnIBAYw8DNM.jpg,IMG_20220601_145734,1,train,train
+train/IMG_20220601_145744_jpg.rf.nvjpiK8HR8Tp3yyP22Wz.jpg,IMG_20220601_145744,1,train,train
+train/IMG_20220601_145803_jpg.rf.joFMUJbbLRTfvy5IE9BD.jpg,IMG_20220601_145803,1,train,train
+train/IMG_20220601_145900_jpg.rf.eD56SArLsrLA0mDSgDg5.jpg,IMG_20220601_145900,1,train,train
+train/IMG_20220601_145956_jpg.rf.7R3KrjRmWdrnJ9nVZQeI.jpg,IMG_20220601_145956,1,train,train
+train/IMG_20220601_150008_jpg.rf.YpugIAVcilo6Dq96PMlr.jpg,IMG_20220601_150008,1,train,train
+train/IMG_20220601_150030_jpg.rf.6KxHX8EvWeEmaDknoyuR.jpg,IMG_20220601_150030,1,train,train
+train/IMG_20220601_150045_jpg.rf.tPNJoM5U8gWou9EbYRif.jpg,IMG_20220601_150045,1,train,train
+train/IMG_20220601_150058_jpg.rf.hbeXCSlzaXdHzhUIAhGx.jpg,IMG_20220601_150058,1,train,train
+train/IMG_20220601_150119_jpg.rf.ZPwVJLyoXInIuNzkf3Nw.jpg,IMG_20220601_150119,1,train,train
+train/IMG_20220601_150138_jpg.rf.B9bBzXDT25ZR1nqqE5By.jpg,IMG_20220601_150138,1,train,train
+train/IMG_20220601_150200_jpg.rf.xSwJk54JJH4UtCzLapgE.jpg,IMG_20220601_150200,1,train,train
+train/IMG_20220601_150256_jpg.rf.uKt4m2GB3D3B7dai2A1v.jpg,IMG_20220601_150256,1,train,train
+train/IMG_20220601_150305_jpg.rf.ShayhkP8BHd0Rzb8sZw9.jpg,IMG_20220601_150305,1,train,train
+train/IMG_20220601_150326_jpg.rf.JQf2vsbQbisfMk6Na3I1.jpg,IMG_20220601_150326,1,train,train
+train/IMG_20220601_150337_jpg.rf.CfXaPrZc9H79AA1Zua4I.jpg,IMG_20220601_150337,1,train,train
+train/IMG_20220601_150349_jpg.rf.eA9L7AwXHwNhiDgPJJYT.jpg,IMG_20220601_150349,1,train,train
+train/IMG_20220601_150400_jpg.rf.8YSNrfqxi1M5lP7OYBV1.jpg,IMG_20220601_150400,1,train,train
+train/IMG_20220601_150409_jpg.rf.MZYc97zykDjXbHuWhxcj.jpg,IMG_20220601_150409,1,train,train
+train/IMG_20220601_150418_jpg.rf.8qHyapcEBMemVum1qPkx.jpg,IMG_20220601_150418,1,train,train
+train/IMG_20220601_150431_jpg.rf.DA7MdeVmSaO4CmrniAYM.jpg,IMG_20220601_150431,1,train,train
+train/IMG_20220601_150441_jpg.rf.MNqbvifMDl2R67sjk9sL.jpg,IMG_20220601_150441,1,train,train
+train/IMG_20220601_150449_jpg.rf.nnQUYPRfGIBHxkAdxV7W.jpg,IMG_20220601_150449,1,train,train
+train/IMG_20220601_150458_jpg.rf.ClhnEcqvLDAgGiXVrZ9s.jpg,IMG_20220601_150458,1,train,train
+train/IMG_20220601_150519_jpg.rf.rXfdZvcmjboKd7mFs7vs.jpg,IMG_20220601_150519,1,train,train
+train/IMG_20220601_150527_jpg.rf.9Jf97Qq4pgRRKLUoAcCz.jpg,IMG_20220601_150527,1,train,train
+train/IMG_20220601_150536_jpg.rf.XIQTMiqg0O5LUfzcK93d.jpg,IMG_20220601_150536,1,train,train
+train/IMG_20220601_150557_jpg.rf.66WiA1VG0hX8cdpU2rX9.jpg,IMG_20220601_150557,1,train,train
+train/IMG_20220601_150642_jpg.rf.Kpi2A4Dvmeb5N2EaCkyq.jpg,IMG_20220601_150642,1,train,train
+train/IMG_20220601_150650_jpg.rf.Yhee0fx8CIx8HB1qqZiF.jpg,IMG_20220601_150650,1,train,train
+train/IMG_20220601_150758_jpg.rf.8RHNjx70NRrulCtYg2Ir.jpg,IMG_20220601_150758,1,train,train
+train/IMG_20220601_150825_jpg.rf.WoRnUuVGR5BcWFNdzOyv.jpg,IMG_20220601_150825,1,train,train
+train/IMG_20220601_150947_jpg.rf.Q0DSiC9O9552j1j4vejq.jpg,IMG_20220601_150947,1,train,train
+train/IMG_20220601_150959_jpg.rf.IBMsCI1RCAO1sKJDcPM9.jpg,IMG_20220601_150959,1,train,train
+train/IMG_20220601_151016_jpg.rf.riHjvcixVLJkBoNyMwvW.jpg,IMG_20220601_151016,1,train,train
+train/IMG_20220601_151112_jpg.rf.VvSASnhzLfoE86HupyJt.jpg,IMG_20220601_151112,1,train,train
+train/IMG_20220601_151129_jpg.rf.wejYPmn4pPL5UKycgoru.jpg,IMG_20220601_151129,1,train,train
+train/IMG_20220601_151136_jpg.rf.floPKZT4OH6GE29ythsf.jpg,IMG_20220601_151136,1,train,train
+train/IMG_20220601_151148_jpg.rf.koEH60TH2Ugd14VCDolg.jpg,IMG_20220601_151148,1,train,train
+train/IMG_20220601_151246_jpg.rf.8lkhL51awIsVRfgY3MG4.jpg,IMG_20220601_151246,1,train,train
+train/IMG_20220601_151301_jpg.rf.El4QNv29d6R9ZO5CiAL3.jpg,IMG_20220601_151301,1,train,train
+train/IMG_20220601_151301_jpg.rf.ZDqFCxUhJkb0P41ZkUAb.jpg,IMG_20220601_151301,1,train,train
+train/IMG_20220601_151317_jpg.rf.FPNVG2vDRhKcxSZPh6SL.jpg,IMG_20220601_151317,1,train,train
+train/IMG_20220601_151338_jpg.rf.GWpV2mDJejOAircZbTgI.jpg,IMG_20220601_151338,1,train,train
+train/IMG_20220601_151353_jpg.rf.XwYkOx4Ddd4asZar9PdZ.jpg,IMG_20220601_151353,1,train,train
+train/IMG_20220601_151401_jpg.rf.wEqU4HcQUDonD0E7VwLx.jpg,IMG_20220601_151401,1,train,train
+train/IMG_20220601_151508_jpg.rf.7wsozAWXtohw1z06azCM.jpg,IMG_20220601_151508,1,train,train
+train/IMG_20220715_153237_jpg.rf.gRGAFMPvPjLT7Dccnc09.jpg,IMG_20220715_153237,50,test,train
+train/IMG_20220715_153243_jpg.rf.q8P7BbM2ponmOyaLE6yo.jpg,IMG_20220715_153243,50,test,train
+train/IMG_20220720_143952_jpg.rf.jsPoTRPFqhdoU8WEbLyk.jpg,IMG_20220720_143952,0,train,train
+train/IMG_20220720_144046_jpg.rf.B69zGHKg3saJF0luQngu.jpg,IMG_20220720_144046,0,train,train
+train/IMG_20220720_144139_jpg.rf.6Ncmv5ESBzEuaocpOCRX.jpg,IMG_20220720_144139,0,train,train
+train/IMG_20220720_144225_jpg.rf.fmmNO2auMEiYU8LCVdWE.jpg,IMG_20220720_144225,0,train,train
+train/IMG_20220720_144250_jpg.rf.Qu0yjMEI5vPZiC7xMJcv.jpg,IMG_20220720_144250,0,train,train
+train/IMG_20220720_144414_jpg.rf.yzJozeqp2jbMNe0KyD3l.jpg,IMG_20220720_144414,0,train,train
+train/IMG_20220720_144602_jpg.rf.yVXd8GJVkVbIaPQYBqUe.jpg,IMG_20220720_144602,0,train,train
+train/IMG_20220720_144628_jpg.rf.5eHLAijFcqsx2ip8iMFN.jpg,IMG_20220720_144628,0,train,train
+train/IMG_20220720_144800_jpg.rf.VdG56AePAvICtC17HRj9.jpg,IMG_20220720_144800,0,train,train
+train/IMG_20220720_144949_jpg.rf.5d74T3o333cSiOnqSA61.jpg,IMG_20220720_144949,0,train,train
+train/IMG_20220720_145033_jpg.rf.paGJCMn3Ps24Qe32fV8p.jpg,IMG_20220720_145033,0,train,train
+train/IMG_20220720_145041_jpg.rf.I8mmjQhTD7zsTyxArnGo.jpg,IMG_20220720_145041,0,train,train
+train/IMG_20220720_145104_jpg.rf.EFB0wwvlMETdACjKak5y.jpg,IMG_20220720_145104,0,train,train
+train/IMG_20220720_145131_jpg.rf.8b9B5fqvPtpDDyRw0bLS.jpg,IMG_20220720_145131,0,train,train
+train/IMG_20220720_163427_jpg.rf.GLIRhpPuHrvEHYIhG14u.jpg,IMG_20220720_163427,0,train,train
+train/IMG_20220720_163517_jpg.rf.V8TCNaYOE9WIai6j6hXF.jpg,IMG_20220720_163517,0,train,train
+train/IMG_20220720_163607_jpg.rf.gQs86iiEorTDyjFQegwM.jpg,IMG_20220720_163607,0,train,train
+train/IMG_20220720_163652_jpg.rf.v9y5ajj1Ixozls4E7szD.jpg,IMG_20220720_163652,0,train,train
+train/IMG_20220720_163714_jpg.rf.TKit965W7bFiUIX8xVqS.jpg,IMG_20220720_163714,0,train,train
+train/IMG_20220720_163757_jpg.rf.9i2fFM8JhDgeMUTzHQJY.jpg,IMG_20220720_163757,0,train,train
+train/IMG_20220720_163834_jpg.rf.8nsVJOehi5z7Wg5jcK1O.jpg,IMG_20220720_163834,0,train,train
+train/IMG_20220720_163853_jpg.rf.AJzlS5GOFvsMjzhUz6b8.jpg,IMG_20220720_163853,0,train,train
+train/IMG_20220720_163911_jpg.rf.uv385ugXQJefkvexySkZ.jpg,IMG_20220720_163911,0,train,train
+train/IMG_20220818_144300-jpg_jpg.rf.ntJ80jRlJtstms0wMkOi.jpg,IMG_20220818_144300-jpg,0,train,train
+train/IMG_20220818_144317-jpg_jpg.rf.tyGfTwyYiSXQMNcttaYF.jpg,IMG_20220818_144317-jpg,0,train,train
+train/IMG_20220818_144704-jpg_jpg.rf.lUCgDZ0O335eWTGIpvla.jpg,IMG_20220818_144704-jpg,0,train,train
+train/IMG_20220818_144718-jpg_jpg.rf.jgZUpCxs62ReKgkaRrn5.jpg,IMG_20220818_144718-jpg,0,train,train
+train/IMG_20220818_144806-jpg_jpg.rf.bQ4xCrji8GomXjJywywO.jpg,IMG_20220818_144806-jpg,0,train,train
+train/IMG_20220818_150958-jpg_jpg.rf.uqNrd9ymHOjxrTJeiJKI.jpg,IMG_20220818_150958-jpg,23,valid,train
+train/IMG_20220818_151006-jpg_jpg.rf.dw2uoKcPMzP6pG9723lR.jpg,IMG_20220818_151006-jpg,23,valid,train
+train/IMG_20220818_151014-jpg_jpg.rf.eXwNHRV1nqA8Tq7velZH.jpg,IMG_20220818_151014-jpg,23,valid,train
+train/IMG_20220818_151248-jpg_jpg.rf.VD9yEocDhhpajVDId27K.jpg,IMG_20220818_151248-jpg,23,valid,train
+train/IMG_20220818_151254-jpg_jpg.rf.nnzRE7PbZA8IL1nhmqDY.jpg,IMG_20220818_151254-jpg,23,valid,train
+train/IMG_20220818_151301-jpg_jpg.rf.wQZJnVGHDIh1Xvq8wBzX.jpg,IMG_20220818_151301-jpg,23,valid,train
+train/IMG_20220818_151308-jpg_jpg.rf.z56dgcAib9WtjhoC6iE3.jpg,IMG_20220818_151308-jpg,23,valid,train
+train/IMG_20220818_152226-jpg_jpg.rf.weymRkPKL5yxAYoaDO2v.jpg,IMG_20220818_152226-jpg,0,train,train
+train/IMG_20220818_152236-jpg_jpg.rf.NQx3D1puc2Xw4CuXl0cM.jpg,IMG_20220818_152236-jpg,0,train,train
+train/IMG_20220818_152245-jpg_jpg.rf.wSSSbLeDSRebeN4g2SPg.jpg,IMG_20220818_152245-jpg,0,train,train
+train/IMG_20220818_152518-jpg_jpg.rf.C08AGMkJ0bzB51lObofF.jpg,IMG_20220818_152518-jpg,0,train,train
+train/IMG_20220818_152531-jpg_jpg.rf.DKmfNKfLuBXuGi0uEQyZ.jpg,IMG_20220818_152531-jpg,0,train,train
+train/IMG_5166_JPG_jpg.rf.lmPjmBjdPzsTVSeQaWq5.jpg,IMG_5166_JPG,7,train,train
+train/IMG_5167_JPG_jpg.rf.Kfp897EbrbJbZLSXEweK.jpg,IMG_5167_JPG,7,train,train
+train/IMG_5167_JPG_jpg.rf.iYt7rdV8WusB3SfZYBG4.jpg,IMG_5167_JPG,7,train,train
+train/IMG_5170_JPG_jpg.rf.ok73Dndzzhup299Is9X3.jpg,IMG_5170_JPG,7,train,train
+train/IMG_5170_JPG_jpg.rf.tUIjXMY6lfJcwJHsLTGf.jpg,IMG_5170_JPG,7,train,train
+train/IMG_5171_JPG_jpg.rf.hqilGyDYnV1HXEog5a9g.jpg,IMG_5171_JPG,7,train,train
+train/IMG_5171_JPG_jpg.rf.uY0H3bdHm7Ke9PYw4mlu.jpg,IMG_5171_JPG,7,train,train
+train/IMG_5172_JPG_jpg.rf.96aBUG6rt18yczIAtskq.jpg,IMG_5172_JPG,7,train,train
+train/IMG_5172_JPG_jpg.rf.UVK5saIhqwcIVlEWHrfD.jpg,IMG_5172_JPG,7,train,train
+train/IMG_5173_JPG_jpg.rf.x3EaQRCs48vdnLaLTpx3.jpg,IMG_5173_JPG,7,train,train
+train/IMG_5174_JPG_jpg.rf.ObSmASBGnJ1SHfQEtu0m.jpg,IMG_5174_JPG,7,train,train
+train/IMG_5175_JPG_jpg.rf.iiLMiLjq6Uc1BjSud3OA.jpg,IMG_5175_JPG,7,train,train
+train/IMG_5177_JPG_jpg.rf.GeNBY5OQHxqrw3pZwORZ.jpg,IMG_5177_JPG,7,train,train
+train/IMG_5177_JPG_jpg.rf.Nez2YKQPLX2ldIP6SVRG.jpg,IMG_5177_JPG,7,train,train
+train/IMG_5178_JPG_jpg.rf.RIBkfiygeZvCKYqRY6oh.jpg,IMG_5178_JPG,7,train,train
+train/IMG_5178_JPG_jpg.rf.oftAOO1v3Yl9PMzCbFCo.jpg,IMG_5178_JPG,7,train,train
+train/IMG_5180_JPG_jpg.rf.ULnXxg7uUXZvVQjKVEXV.jpg,IMG_5180_JPG,7,train,train
+train/IMG_5180_JPG_jpg.rf.sVsurX3kmCP9PdljBLTC.jpg,IMG_5180_JPG,7,train,train
+train/IMG_5181_JPG_jpg.rf.7qaUn1UMVExQFBpLRmSx.jpg,IMG_5181_JPG,7,train,train
+train/IMG_5182_JPG_jpg.rf.jWwn6kEeQL9zvkJ5T68P.jpg,IMG_5182_JPG,7,train,train
+train/IMG_5183_JPG_jpg.rf.jh2g9Ps2cRJDXHBjIJ6M.jpg,IMG_5183_JPG,7,train,train
+train/IMG_5184_JPG_jpg.rf.NWvuReagFEpXjFRqdKZa.jpg,IMG_5184_JPG,7,train,train
+train/IMG_5185_JPG_jpg.rf.F5mvUjjcuTc4Qx7SoVYC.jpg,IMG_5185_JPG,7,train,train
+train/IMG_5186_JPG_jpg.rf.Zw7JUikdfLR3rn1XsMVr.jpg,IMG_5186_JPG,7,train,train
+train/IMG_5187_JPG_jpg.rf.EtDkMfYPPoURQgWMWPAr.jpg,IMG_5187_JPG,7,train,train
+train/IMG_5187_JPG_jpg.rf.ixTdCPgNbBdzbWXrBPWN.jpg,IMG_5187_JPG,7,train,train
+train/IMG_5188_JPG_jpg.rf.fcim9E9jNR3zsDY1n92V.jpg,IMG_5188_JPG,7,train,train
+train/IMG_5189_JPG_jpg.rf.vj0hfd1C6z1h913dpYW5.jpg,IMG_5189_JPG,7,train,train
+train/IMG_5190_JPG_jpg.rf.6Pe2rk2ECYNknSxqsenf.jpg,IMG_5190_JPG,7,train,train
+train/IMG_5192_JPG_jpg.rf.LtfW5rRXUMWLjzWjlSd3.jpg,IMG_5192_JPG,7,train,train
+train/IMG_5195_JPG_jpg.rf.Nqzdl5ZOuJ09WS2X8OKa.jpg,IMG_5195_JPG,10,train,train
+train/IMG_5196_JPG_jpg.rf.QZegt7aP87oKGPVl4oOv.jpg,IMG_5196_JPG,10,train,train
+train/IMG_5197_JPG_jpg.rf.tVS91yvQLBVjKdJAEVIi.jpg,IMG_5197_JPG,10,train,train
+train/IMG_5198_JPG_jpg.rf.XYbsa3FhuWNbPTnBFXY5.jpg,IMG_5198_JPG,10,train,train
+train/IMG_5199_JPG_jpg.rf.Z72wAb2d1qx1kAQUtyK9.jpg,IMG_5199_JPG,10,train,train
+train/IMG_5200_JPG_jpg.rf.OfuLCP1PZXgx1D9LXerE.jpg,IMG_5200_JPG,10,train,train
+train/IMG_5202_JPG_jpg.rf.iHtWZPMEjfqvL3eEttOG.jpg,IMG_5202_JPG,10,train,train
+train/IMG_5203_JPG_jpg.rf.RdRT2GuqIYRGoMnc8B4x.jpg,IMG_5203_JPG,10,train,train
+train/IMG_5204_JPG_jpg.rf.LoWcY6zct0xg9Ad1T5nr.jpg,IMG_5204_JPG,10,train,train
+train/IMG_5205_JPG_jpg.rf.zwVRa5gSNJCeafPlHjQD.jpg,IMG_5205_JPG,10,train,train
+train/IMG_5206_JPG_jpg.rf.YYTFGZeIzOxE9ulhphV4.jpg,IMG_5206_JPG,10,train,train
+train/IMG_5207_JPG_jpg.rf.gzeMKFBeHvyPRV8n0ynM.jpg,IMG_5207_JPG,10,train,train
+train/IMG_5208_JPG_jpg.rf.tNYHfuYZflH6HTDRVh5u.jpg,IMG_5208_JPG,10,train,train
+train/IMG_5209_JPG_jpg.rf.GteeVFQQwK3wpbb47U8e.jpg,IMG_5209_JPG,10,train,train
+train/IMG_5210_JPG_jpg.rf.rzwQuTvIjEfDmQ2oZ1RB.jpg,IMG_5210_JPG,10,train,train
+train/IMG_5212_JPG_jpg.rf.AwuN1wnx6x3Vd20sFOlA.jpg,IMG_5212_JPG,10,train,train
+train/IMG_5213_JPG_jpg.rf.yx1dMQkrqfx4dAuXGOIy.jpg,IMG_5213_JPG,10,train,train
+train/IMG_5216_JPG_jpg.rf.SuDrJsNQtQpU4UiKNJf5.jpg,IMG_5216_JPG,32,valid,train
+train/IMG_5218_JPG_jpg.rf.NtNhnRk3iagZjGmutBSk.jpg,IMG_5218_JPG,32,valid,train
+train/IMG_5224_JPG_jpg.rf.HyKKJn1g7s49RxR1SWEO.jpg,IMG_5224_JPG,87,test,train
+train/IMG_5228_JPG_jpg.rf.aMqWUYaPIqi3eD21hLtG.jpg,IMG_5228_JPG,27,train,train
+train/IMG_5229_JPG_jpg.rf.hkuTkYgnePr145pKXmBV.jpg,IMG_5229_JPG,27,train,train
+train/IMG_5230_JPG_jpg.rf.uXw2S25MBlo9GU9RrKUV.jpg,IMG_5230_JPG,27,train,train
+train/IMG_5231_JPG_jpg.rf.ke0cn1IolPtlauqBizNm.jpg,IMG_5231_JPG,27,train,train
+train/IMG_5232_JPG_jpg.rf.VOzjn3vZHF7H35PWuh3a.jpg,IMG_5232_JPG,27,train,train
+train/IMG_5233_JPG_jpg.rf.hK2DluRiVEPDs17Zhkn3.jpg,IMG_5233_JPG,27,train,train
+train/IMG_5234_JPG_jpg.rf.GzViRTcGSmvWMwcYTWEH.jpg,IMG_5234_JPG,27,train,train
+train/IMG_5237_JPG_jpg.rf.dhWzSDY0wSmOtricpq8l.jpg,IMG_5237_JPG,88,test,train
+train/IMG_5243_JPG_jpg.rf.hOxs2hcKXWlBA8xQ0P3f.jpg,IMG_5243_JPG,4,train,train
+train/IMG_5243_JPG_jpg.rf.prDoCecN1czkuYycBFQU.jpg,IMG_5243_JPG,4,train,train
+train/IMG_5244_JPG_jpg.rf.LMtv9Vaz4EY0t9ZTdBJ3.jpg,IMG_5244_JPG,4,train,train
+train/IMG_5244_JPG_jpg.rf.v1g67MXp7cU9oykP5BBX.jpg,IMG_5244_JPG,4,train,train
+train/IMG_5245_JPG_jpg.rf.NlTucKBtvRa3cuwBAqCb.jpg,IMG_5245_JPG,4,train,train
+train/IMG_5246_JPG_jpg.rf.VpffXdzhlcVzeWtEFD5P.jpg,IMG_5246_JPG,4,train,train
+train/IMG_5247_JPG_jpg.rf.8VKFSb9QQWgH14RvlJ0n.jpg,IMG_5247_JPG,4,train,train
+train/IMG_5248_JPG_jpg.rf.fcwIMMQxP1Zpw2iYB7tx.jpg,IMG_5248_JPG,4,train,train
+train/IMG_5249_JPG_jpg.rf.PEu45u4Tst9l4rApFCNG.jpg,IMG_5249_JPG,4,train,train
+train/IMG_5251_JPG_jpg.rf.VnipdYpCfe13ln7o66l0.jpg,IMG_5251_JPG,4,train,train
+train/IMG_5253_JPG_jpg.rf.U9V9Pd1ebQbB2JxTcUsV.jpg,IMG_5253_JPG,4,train,train
+train/IMG_5255_JPG_jpg.rf.9I5lG3SH7zYOKXDw4ZhF.jpg,IMG_5255_JPG,4,train,train
+train/IMG_5256_JPG_jpg.rf.XLvf4cMk5K7ftl1ZKDxj.jpg,IMG_5256_JPG,4,train,train
+train/IMG_5257_JPG_jpg.rf.XpKkOZaEFrqIqcpbAmLy.jpg,IMG_5257_JPG,4,train,train
+train/IMG_5258_JPG_jpg.rf.DnUDcdTTntRcMXvLAh98.jpg,IMG_5258_JPG,4,train,train
+train/IMG_5259_JPG_jpg.rf.AQQK4s7nAVY2XZdDzjIK.jpg,IMG_5259_JPG,4,train,train
+train/IMG_5259_JPG_jpg.rf.ysnXSZdZaHbCRHS031SK.jpg,IMG_5259_JPG,4,train,train
+train/IMG_5261_JPG_jpg.rf.bBZFGUztrwWoGnhDSdCS.jpg,IMG_5261_JPG,4,train,train
+train/IMG_5262_JPG_jpg.rf.Wb6dNacEwBdEJI6hjvnp.jpg,IMG_5262_JPG,4,train,train
+train/IMG_5263_JPG_jpg.rf.AzcEY5i2FktDovurLn3e.jpg,IMG_5263_JPG,4,train,train
+train/IMG_5264_JPG_jpg.rf.SX9EDfjrux7lvgSf3JOt.jpg,IMG_5264_JPG,4,train,train
+train/IMG_5265_JPG_jpg.rf.lqjqwdf0gdY6eY4Axmqs.jpg,IMG_5265_JPG,4,train,train
+train/IMG_5266_JPG_jpg.rf.BQEbvgJC7L6hpHuiLNhy.jpg,IMG_5266_JPG,4,train,train
+train/IMG_5267_JPG_jpg.rf.lbYOKgzNGsFFEdPQuTud.jpg,IMG_5267_JPG,4,train,train
+train/IMG_5268_JPG_jpg.rf.q33Q8QHqDswQ2qaZVIoH.jpg,IMG_5268_JPG,4,train,train
+train/IMG_5271_JPG_jpg.rf.cR672o8AcI8VZSkUiA5d.jpg,IMG_5271_JPG,4,train,train
+train/IMG_5272_JPG_jpg.rf.b0v6TIzHGvP6uvxXCTS9.jpg,IMG_5272_JPG,4,train,train
+train/IMG_5274_JPG_jpg.rf.LNo24ylVXURbSLpZL684.jpg,IMG_5274_JPG,4,train,train
+train/IMG_5275_JPG_jpg.rf.CURWSGr7tYkp7Mm0qPO8.jpg,IMG_5275_JPG,4,train,train
+train/IMG_5276_JPG_jpg.rf.jSssuP3eBtmuNve1nRDh.jpg,IMG_5276_JPG,4,train,train
+train/IMG_5277_JPG_jpg.rf.ogqxtwwjFMpIyaFal2or.jpg,IMG_5277_JPG,4,train,train
+train/IMG_5279_JPG_jpg.rf.jW9Bwo780QFE66mjpzyN.jpg,IMG_5279_JPG,4,train,train
+train/IMG_5280_JPG_jpg.rf.dRiI64JGxVjrq9GVoBbw.jpg,IMG_5280_JPG,4,train,train
+train/IMG_5280_JPG_jpg.rf.fg6l1SizEaWyc1ZCQWB3.jpg,IMG_5280_JPG,4,train,train
+train/IMG_5281_JPG_jpg.rf.znYFf0sqiTXDndbXyJYT.jpg,IMG_5281_JPG,4,train,train
+train/IMG_5282_JPG_jpg.rf.7eRqCc6vkNtZR9J1XC18.jpg,IMG_5282_JPG,4,train,train
+train/IMG_5285_JPG_jpg.rf.6Iwb7g8JeVCXOShWgimp.jpg,IMG_5285_JPG,12,valid,train
+train/IMG_5285_JPG_jpg.rf.GPxrH2L72o6uthas0nYg.jpg,IMG_5285_JPG,12,valid,train
+train/IMG_5287_JPG_jpg.rf.L5RR0dp8g56Oo1iFvt9w.jpg,IMG_5287_JPG,12,valid,train
+train/IMG_5289_JPG_jpg.rf.lqMK3u2rYbvqbIJUQLOb.jpg,IMG_5289_JPG,12,valid,train
+train/IMG_5290_JPG_jpg.rf.h2PYaOvUBA6konhW5GZu.jpg,IMG_5290_JPG,12,valid,train
+train/IMG_5291_JPG_jpg.rf.LBbZPoXkx0hEDRM2V9VO.jpg,IMG_5291_JPG,12,valid,train
+train/IMG_5292_JPG_jpg.rf.iOWvG8soltnW3TkP8mbZ.jpg,IMG_5292_JPG,12,valid,train
+train/IMG_5293_JPG_jpg.rf.kDZ6ZwidOiC9buhn1pZz.jpg,IMG_5293_JPG,12,valid,train
+train/IMG_5294_JPG_jpg.rf.UOnQsWhfvRpBwS2Ylzan.jpg,IMG_5294_JPG,12,valid,train
+train/IMG_5295_JPG_jpg.rf.bPNjMHE81fhnhQNHn14h.jpg,IMG_5295_JPG,12,valid,train
+train/IMG_5296_JPG_jpg.rf.XV1Mymsd8Y3BGGo0voln.jpg,IMG_5296_JPG,12,valid,train
+train/IMG_5298_JPG_jpg.rf.SaQH9GqInj0r2YqOoLuQ.jpg,IMG_5298_JPG,12,valid,train
+train/IMG_5299_JPG_jpg.rf.z0UHOiG5outZghDugn7b.jpg,IMG_5299_JPG,12,valid,train
+train/IMG_5300_JPG_jpg.rf.FwDvfwtnTjUTbBZXUgxn.jpg,IMG_5300_JPG,12,valid,train
+train/IMG_5301_JPG_jpg.rf.n1jbkLQjq4ET1rY7AtpT.jpg,IMG_5301_JPG,12,valid,train
+train/IMG_5302_JPG_jpg.rf.oVfttQ6yJOAztPzAlXXm.jpg,IMG_5302_JPG,12,valid,train
+train/IMG_5308_JPG_jpg.rf.S6R3kWlHB0VVzTRbm4eT.jpg,IMG_5308_JPG,89,test,train
+train/IMG_5314_JPG_jpg.rf.agp4nw6RObbnzBpvTQUr.jpg,IMG_5314_JPG,90,valid,train
+train/IMG_5320_JPG_jpg.rf.k1MOvUl93n8CcFkwwUsR.jpg,IMG_5320_JPG,91,test,train
+train/IMG_5326_JPG_jpg.rf.Wpxn1zVTHYOMefdUpPDq.jpg,IMG_5326_JPG,92,train,train
+train/IMG_5329_JPG_jpg.rf.AHhYrDBGJO94uJPlO13W.jpg,IMG_5329_JPG,25,test,train
+train/IMG_5332_JPG_jpg.rf.FPibc2WjSWLsi7uPSDkn.jpg,IMG_5332_JPG,25,test,train
+train/IMG_5333_JPG_jpg.rf.gvRt0RaS1O3YzlACjNyj.jpg,IMG_5333_JPG,25,test,train
+train/IMG_5335_JPG_jpg.rf.TyEspjNuFQRLnvgJPxGp.jpg,IMG_5335_JPG,25,test,train
+train/IMG_5337_JPG_jpg.rf.MXBvQbVjYHcPw1VtCO45.jpg,IMG_5337_JPG,25,test,train
+train/IMG_5340_JPG_jpg.rf.JsMWKgVt1DarXi9B18IP.jpg,IMG_5340_JPG,19,test,train
+train/IMG_5341_JPG_jpg.rf.hvOb2NZhtnXkIRtmFDPh.jpg,IMG_5341_JPG,19,test,train
+train/IMG_5341_JPG_jpg.rf.q2bg5SDrtER9jqHEsHax.jpg,IMG_5341_JPG,19,test,train
+train/IMG_5343_JPG_jpg.rf.wpA4QcHfdLrpTUw0ab2u.jpg,IMG_5343_JPG,19,test,train
+train/IMG_5344_JPG_jpg.rf.TkMselZgO6kgp4q2nQPq.jpg,IMG_5344_JPG,19,test,train
+train/IMG_5345_JPG_jpg.rf.rNuG9V2jxDfN3RbhCY9e.jpg,IMG_5345_JPG,19,test,train
+train/IMG_5346_JPG_jpg.rf.dKWKohwV1Xf697PNN1Bn.jpg,IMG_5346_JPG,19,test,train
+train/IMG_5348_JPG_jpg.rf.whKJOIuxkzDNIeQRZCwm.jpg,IMG_5348_JPG,19,test,train
+train/IMG_6093_JPG_jpg.rf.m90tDXnYPxRPYdNpEozb.jpg,IMG_6093_JPG,48,train,train
+train/IMG_6114_JPG_jpg.rf.GTPwm5Q7CWF7CBLqlu2G.jpg,IMG_6114_JPG,51,valid,train
+train/IMG_6115_JPG_jpg.rf.UZTe57xRnGRQcW5jLjy2.jpg,IMG_6115_JPG,51,valid,train
+train/IMG_6168_JPG_jpg.rf.TXGzc3oCiCPGLYzUOm0G.jpg,IMG_6168_JPG,8,train,train
+train/IMG_6169_JPG_jpg.rf.CrsDUOxsnmAzo66SH6h2.jpg,IMG_6169_JPG,8,train,train
+train/IMG_6173_JPG_jpg.rf.xphF26SqbbBx3dedy4p8.jpg,IMG_6173_JPG,8,train,train
+train/IMG_6174_JPG_jpg.rf.nmNtWxlQQWPnteZGWAWO.jpg,IMG_6174_JPG,8,train,train
+train/IMG_6175_JPG_jpg.rf.iHhmr7sKPbQBxLkF51sJ.jpg,IMG_6175_JPG,8,train,train
+train/IMG_6177_JPG_jpg.rf.OBN0pNoYx31XygyFl0EP.jpg,IMG_6177_JPG,8,train,train
+train/IMG_6179_JPG_jpg.rf.kxWsVIBfsnu48gyOhCAV.jpg,IMG_6179_JPG,8,train,train
+train/IMG_6180_JPG_jpg.rf.Vr1AMsV2S4moNNHZu39i.jpg,IMG_6180_JPG,8,train,train
+train/IMG_6181_JPG_jpg.rf.yldpi5tDxg06QNZtZey7.jpg,IMG_6181_JPG,8,train,train
+train/IMG_6182_JPG_jpg.rf.lw6mIBk9hs9wnmrb9O3S.jpg,IMG_6182_JPG,8,train,train
+train/IMG_6185_JPG_jpg.rf.XhneWp4AH2PH9VUJY9kx.jpg,IMG_6185_JPG,8,train,train
+train/IMG_6188_JPG_jpg.rf.NDBxOJCidpLW2oLbGiFt.jpg,IMG_6188_JPG,8,train,train
+train/IMG_6189_JPG_jpg.rf.v86CanxoWBBeTZeAIHkj.jpg,IMG_6189_JPG,8,train,train
+train/IMG_6190_JPG_jpg.rf.jOjufPz2nEdLnhvlZa2U.jpg,IMG_6190_JPG,8,train,train
+train/IMG_6191_JPG_jpg.rf.dFICCTgjGd1tr2Rj80jA.jpg,IMG_6191_JPG,8,train,train
+train/IMG_6192_JPG_jpg.rf.FyfZeXUEf4DIbXBgXR5y.jpg,IMG_6192_JPG,8,train,train
+train/IMG_6195_JPG_jpg.rf.Hxqi55xsLRUeARH1RwtC.jpg,IMG_6195_JPG,8,train,train
+train/IMG_6201_JPG_jpg.rf.xFtXKNEdmn3mVmOMktAk.jpg,IMG_6201_JPG,52,train,train
+train/IMG_6203_JPG_jpg.rf.VmtCmigCoaZIl3v0CfP8.jpg,IMG_6203_JPG,52,train,train
+train/IMG_6208_JPG_jpg.rf.jt6KaakjReBephL139eO.jpg,IMG_6208_JPG,35,test,train
+train/IMG_6209_JPG_jpg.rf.uXo2qefnnhgVn48cTYYU.jpg,IMG_6209_JPG,35,test,train
+train/IMG_6210_JPG_jpg.rf.ZjSc0Ksbj90Vo92LCPAs.jpg,IMG_6210_JPG,35,test,train
+train/IMG_6213_JPG_jpg.rf.JSmm8IlicBjBKAIzD9oA.jpg,IMG_6213_JPG,20,train,train
+train/IMG_6215_JPG_jpg.rf.ulEVuEljr1cQyJ2bjz6Q.jpg,IMG_6215_JPG,20,train,train
+train/IMG_6216_JPG_jpg.rf.ir0wFeIiYmVYmninc1K3.jpg,IMG_6216_JPG,20,train,train
+train/IMG_6218_JPG_jpg.rf.CwQ5o6uGSULuMHREHm9g.jpg,IMG_6218_JPG,20,train,train
+train/IMG_6220_JPG_jpg.rf.jvz2raiBC5wLONEMWysY.jpg,IMG_6220_JPG,20,train,train
+train/IMG_6221_JPG_jpg.rf.LKUhNudGwIPrPwTS3LZR.jpg,IMG_6221_JPG,20,train,train
+train/IMG_6222_JPG_jpg.rf.NIGDXvdMi5CTP2yH35VS.jpg,IMG_6222_JPG,20,train,train
+train/IMG_6516-JPG_jpg.rf.Kd53LbnwimMZkfzMHslm.jpg,IMG_6516-JPG,30,test,train
+train/IMG_6517-JPG_jpg.rf.iSghJJmBQFZ2xIrhuGWy.jpg,IMG_6517-JPG,30,test,train
+train/IMG_6518-JPG_jpg.rf.UmqAK0ZY3NPy9bFzKdY4.jpg,IMG_6518-JPG,30,test,train
+train/IMG_6524-JPG_jpg.rf.d3czMLcNOSIpFsm5jvDQ.jpg,IMG_6524-JPG,15,train,train
+train/IMG_6530-JPG_jpg.rf.LKt4uTBZ2ZTlk1k6xgTn.jpg,IMG_6530-JPG,15,train,train
+train/IMG_6531-JPG_jpg.rf.Oowx7LGvv3i7MfFSN56M.jpg,IMG_6531-JPG,15,train,train
+train/IMG_6532-JPG_jpg.rf.N1VknIfXzdfuvClfkStv.jpg,IMG_6532-JPG,15,train,train
+train/IMG_6534-JPG_jpg.rf.67dBiykXXlHdL4k1g1sA.jpg,IMG_6534-JPG,15,train,train
+train/IMG_6535-JPG_jpg.rf.VxEUPEmb4e5MUSrLycXC.jpg,IMG_6535-JPG,15,train,train
+train/IMG_6536-JPG_jpg.rf.YJnKdzybybTS8MGA0RS8.jpg,IMG_6536-JPG,15,train,train
+train/IMG_6537-JPG_jpg.rf.gMuxlQW22K9fDllSdjKO.jpg,IMG_6537-JPG,15,train,train
+train/IMG_6543-JPG_jpg.rf.l91v6SRrSCOP5jCefXAb.jpg,IMG_6543-JPG,42,train,train
+train/IMG_6547-JPG_jpg.rf.EBguGXG5rrPJkV9OYh4n.jpg,IMG_6547-JPG,36,valid,train
+train/IMG_6548-JPG_jpg.rf.Pr6jSlKMoZ3gROhSOuXf.jpg,IMG_6548-JPG,36,valid,train
+train/IMG_6549-JPG_jpg.rf.PSTvu3eAys891Jo7gRha.jpg,IMG_6549-JPG,36,valid,train
+train/S20211220_0001_jpg.rf.ESPbKhp2cabWnJEwMxTo.jpg,S20211220_0001,5,train,train
+train/S20211220_0004_jpg.rf.UHnXZc54aJx5b8xc4l0Y.jpg,S20211220_0004,5,train,train
+train/S20211220_0005_jpg.rf.JSwo5dLBl3BFkvcC5KmX.jpg,S20211220_0005,5,train,train
+train/S20211220_0006_jpg.rf.BZPlP4hVvpSdwMVxzCsd.jpg,S20211220_0006,5,train,train
+train/S20211220_0007_jpg.rf.LCWvpzVmpUKkbArsJAGh.jpg,S20211220_0007,5,train,train
+train/S20211220_0016_jpg.rf.bryG8JIFtbWlzbNoDng1.jpg,S20211220_0016,5,train,train
+train/S20211220_0017_jpg.rf.Td4S0GWdlhg1IGLAWVLj.jpg,S20211220_0017,5,train,train
+train/S20211220_0019_jpg.rf.VAgZ3IPkLABicJyrDKVa.jpg,S20211220_0019,5,train,train
+train/S20211220_0024_jpg.rf.i6TN4a35GhT2C0fxyz3W.jpg,S20211220_0024,5,train,train
+train/S20211220_0025_jpg.rf.zVIgBvPHmUpMiNG9ModY.jpg,S20211220_0025,5,train,train
+train/S20211220_0027_jpg.rf.SLTcSGyYegr7NsBPRV2p.jpg,S20211220_0027,5,train,train
+train/S20211220_0029_jpg.rf.hQL9wuhn9qojSNDtSUde.jpg,S20211220_0029,5,train,train
+train/S20211220_0030_jpg.rf.VWNkhnM7QjjjDK0bUknR.jpg,S20211220_0030,5,train,train
+train/S20211220_0033_jpg.rf.SSMpGnqMM6iK1r9mgvqn.jpg,S20211220_0033,5,train,train
+train/S20211220_0034_jpg.rf.AJQogvZ6UewF4YBD6m6r.jpg,S20211220_0034,5,train,train
+train/S20211220_0036_jpg.rf.JeYmDSspNFwhK9Mqtrt8.jpg,S20211220_0036,5,train,train
+train/S20211220_0037_jpg.rf.XNEstQkgZJNVvRUdac8V.jpg,S20211220_0037,5,train,train
+train/S20211220_0039_jpg.rf.f7hteYBIyrKLSelmynNr.jpg,S20211220_0039,5,train,train
+train/S20211220_0040_jpg.rf.Ne2Y5imLP3VHfJ9G5jF2.jpg,S20211220_0040,5,train,train
+train/S20211220_0041_jpg.rf.FTRtrtM0G5QJlzK9wG55.jpg,S20211220_0041,5,train,train
+train/S20211220_0043_jpg.rf.B6X6kkgjuRxcIIfdprp2.jpg,S20211220_0043,5,train,train
+train/S20211220_0044_jpg.rf.Njr0biad8nV48EYQED2x.jpg,S20211220_0044,5,train,train
+train/S20211220_0046_jpg.rf.7u8wb6Gifx9N9FejIac4.jpg,S20211220_0046,5,train,train
+train/S20211220_0047_jpg.rf.E5omNldjjfJ3oT9Wqanc.jpg,S20211220_0047,5,train,train
+train/S20211220_0051_jpg.rf.6d2d4fnLHiNlbVozxMpa.jpg,S20211220_0051,5,train,train
+train/S20211220_0052_jpg.rf.dTH6UiwKY8sNSj1XxNvD.jpg,S20211220_0052,5,train,train
+train/S20211220_0056_jpg.rf.rde90ad7G8321v76GVjb.jpg,S20211220_0056,5,train,train
+train/S20211220_0057_jpg.rf.o8vox7xg3QFkEnaHfSU0.jpg,S20211220_0057,5,train,train
+train/S20211220_0058_jpg.rf.tmMBltpgjtwNkQX0gnhA.jpg,S20211220_0058,5,train,train
+train/S20211220_0062_jpg.rf.MjU7luxGDjnpMPctPobG.jpg,S20211220_0062,5,train,train
+train/S20211220_0064_jpg.rf.GOcu5TpSs0Lgp9i8Yrns.jpg,S20211220_0064,5,train,train
+train/S20211220_0067_jpg.rf.RyL3mIgjAsh1KWB8tW5u.jpg,S20211220_0067,5,train,train
+train/S20211220_0068_jpg.rf.YIb9U0MylCoLyMwUCdQf.jpg,S20211220_0068,5,train,train
+train/S20211220_0069_jpg.rf.XjvGetoorcBE1QcMco6G.jpg,S20211220_0069,5,train,train
+train/S20211220_0071_jpg.rf.HGdzowstiNEPaUZW5ZEa.jpg,S20211220_0071,5,train,train
+train/S20211220_0072_jpg.rf.DaQxf4zAmWKqnTlZTomH.jpg,S20211220_0072,5,train,train
+train/S20211220_0073_jpg.rf.DJYat68CpxV1qWiKDWGr.jpg,S20211220_0073,5,train,train
+train/S20211220_0074_jpg.rf.etUD5aOPl0dr9VV5TTGT.jpg,S20211220_0074,5,train,train
+train/S20211220_0076_jpg.rf.NkazFXsKPMzZ0C8Hd55u.jpg,S20211220_0076,5,train,train
+train/a_jpg.rf.HtrY5xk39TypwU7flBsS.jpg,a,93,test,train
+train/a_jpg.rf.m7KNMYX44F9XAtfl4gaR.jpg,a,94,test,train
+train/bg4_jpg.rf.JmDThfJqJbcGkue35Mwq.jpg,bg4,0,train,train
+train/d_jpg.rf.d8Y24yjUZRAcq1rcuMV1.jpg,d,95,test,train
+train/dal 12_jpg.rf.qADLw7Hr7dTLTnGFGcpR.jpg,dal 12,14,valid,train
+train/dal 22_jpg.rf.bOLrIDfliudPY4t5Ai3i.jpg,dal 22,14,valid,train
+train/dal 23_jpg.rf.r1unI8xuAhSkjBUzppBD.jpg,dal 23,14,valid,train
+train/dal 24_jpg.rf.E39ZdF0gwnN4lbSZ8SOO.jpg,dal 24,14,valid,train
+train/dal 34_jpg.rf.pqwmnGDwlyj8NPde9Eqj.jpg,dal 34,14,valid,train
+train/dal 3_jpg.rf.xOV7hLep2r7aTa7wDHVp.jpg,dal 3,14,valid,train
+train/dal 44_jpg.rf.FRngzraZVtr15FnmRqsY.jpg,dal 44,14,valid,train
+train/dal 4_jpg.rf.VbbSfJeEg5B1Z11ftic7.jpg,dal 4,14,valid,train
+train/e_jpg.rf.pUBvfCdAuyYRpyDgKnbW.jpg,e,96,test,train
+train/fusarium 10_jpg.rf.ShlHtrvECDCLcykKJkAc.jpg,fusarium 10,2,train,train
+train/fusarium 12_jpg.rf.BUIMXuHfBhCEIRTxobmU.jpg,fusarium 12,2,train,train
+train/fusarium 14_jpg.rf.hwEhlSXJQKsidO5zcNWV.jpg,fusarium 14,2,train,train
+train/fusarium 16_jpg.rf.CK7SOaDut4iMQ8WSEQgG.jpg,fusarium 16,2,train,train
+train/fusarium 17_jpg.rf.wvz1hdHVFWzfcA3d8AyV.jpg,fusarium 17,2,train,train
+train/fusarium 18_jpg.rf.rTKqmph5Eccd6lbud6eS.jpg,fusarium 18,2,train,train
+train/fusarium 19_jpg.rf.RD03PWdWo4mOeiTNNdzh.jpg,fusarium 19,2,train,train
+train/fusarium 20_jpg.rf.MIRV95pZdrpIvCXdpl4X.jpg,fusarium 20,2,train,train
+train/fusarium 21_jpg.rf.bKfAF53RXqoNr7SeYBpa.jpg,fusarium 21,2,train,train
+train/fusarium 23_jpg.rf.OaA1R2OZNEsGpYHlNwon.jpg,fusarium 23,2,train,train
+train/fusarium 24_jpg.rf.S9EasNpQmwEIoWgGfYfT.jpg,fusarium 24,2,train,train
+train/fusarium 25_jpg.rf.YVLiJdztmVCPWZIJgMIb.jpg,fusarium 25,2,train,train
+train/fusarium 26_jpg.rf.GUq49S5Q6o8w2ncwGWGp.jpg,fusarium 26,2,train,train
+train/fusarium 27_jpg.rf.KtH1TnYxmuKLijepMxVY.jpg,fusarium 27,2,train,train
+train/fusarium 29_jpg.rf.BtiSjOSmHBr1MgV3avo9.jpg,fusarium 29,2,train,train
+train/fusarium 32_jpg.rf.6IBpiNfgVSJtC05Vrcnk.jpg,fusarium 32,2,train,train
+train/fusarium 33_jpg.rf.PQaElKDKKJ2f3D7Awy80.jpg,fusarium 33,2,train,train
+train/fusarium 34_jpg.rf.EFl8T33aqYtMXkrolGWQ.jpg,fusarium 34,2,train,train
+train/fusarium 35_jpg.rf.Q1DRHQSKmzvQNFAt4ex5.jpg,fusarium 35,2,train,train
+train/fusarium 36_jpg.rf.MuysliGsKQRqQyUCltU1.jpg,fusarium 36,2,train,train
+train/fusarium 37_jpg.rf.AuJSQwARaehXsnv7yTNA.jpg,fusarium 37,2,train,train
+train/fusarium 4_jpg.rf.FyktGLFD2ff1f5Crw1TY.jpg,fusarium 4,2,train,train
+train/fusarium 5_jpg.rf.DtDzU7wFzHyTdaqSzU3B.jpg,fusarium 5,2,train,train
+train/fusarium 6_jpg.rf.ChhQvbLX16HjzI0T0vnO.jpg,fusarium 6,2,train,train
+train/fusarium 7_jpg.rf.T122SJtjfPwvvmYQOHB8.jpg,fusarium 7,2,train,train
+train/fusarium 8_jpg.rf.78ZSvY3LEOAxBWBcf3lw.jpg,fusarium 8,2,train,train
+train/fusarium10_jpg.rf.x1PN1uO2CrOksurrK0dN.jpg,fusarium10,2,train,train
+train/fusarium13_jpg.rf.Zc7LBrouL2s4BBO0A4NB.jpg,fusarium13,2,train,train
+train/fusarium14_jpg.rf.f5zuakv5IxK4IaZlCHkN.jpg,fusarium14,2,train,train
+train/fusarium15_jpg.rf.cjXnysZ4TtFY4aPNDy6O.jpg,fusarium15,2,train,train
+train/fusarium16_jpg.rf.skxK5FUovdleKDVMJF7S.jpg,fusarium16,2,train,train
+train/fusarium18_jpg.rf.dUQh8u2JaWAkWrNYJuVO.jpg,fusarium18,2,train,train
+train/fusarium19_jpg.rf.iQRHqaKwdLhElZYSQqnQ.jpg,fusarium19,2,train,train
+train/fusarium1_jpg.rf.RFQEgW2t0XTJBBX2vODm.jpg,fusarium1,2,train,train
+train/fusarium20_jpg.rf.TpBo89yWWHjmKeu5rz9X.jpg,fusarium20,2,train,train
+train/fusarium4_jpg.rf.dhchKUKHOBjjvifN57Bt.jpg,fusarium4,2,train,train
+train/fusarium6_jpg.rf.DPQDOZ7dtHZHamkdJBnk.jpg,fusarium6,2,train,train
+train/fusarium9_jpg.rf.Sduj85QqR8genfyLYQDV.jpg,fusarium9,2,train,train
+train/h_jpeg.rf.WuLa73d2U3d1qFUOPwvH.jpeg,h,97,test,train
+train/healthy 11_jpg.rf.9r3XfSGuxfMFHiWZd8B7.jpg,healthy 11,3,train,train
+train/healthy 12_jpg.rf.zaqIUOHq8A4J8RtA72Us.jpg,healthy 12,3,train,train
+train/healthy 13_jpg.rf.zkCBVHfYrVn1Snm37yYu.jpg,healthy 13,3,train,train
+train/healthy 14_jpg.rf.aKpLgguetlsTKAE41uxT.jpg,healthy 14,3,train,train
+train/healthy 17_jpg.rf.Uqo62lJ7DgXqeuNKh8FU.jpg,healthy 17,3,train,train
+train/healthy 18_jpg.rf.IPgcGogPCrBjfmrrOuvg.jpg,healthy 18,3,train,train
+train/healthy 19_jpg.rf.i9d5tNZ2ra7mWSvGYlN0.jpg,healthy 19,3,train,train
+train/healthy 1_jpg.rf.7ixRMvCFrkafgWrCYMxE.jpg,healthy 1,3,train,train
+train/healthy 21_jpg.rf.rLNP3Q88PDtaXwcXdXaz.jpg,healthy 21,3,train,train
+train/healthy 22_jpg.rf.fFiHfXccZoSLMGGUEizQ.jpg,healthy 22,3,train,train
+train/healthy 23_jpg.rf.MeYLijyzeUNxGLOwQfq0.jpg,healthy 23,3,train,train
+train/healthy 24_jpg.rf.AG0ASVt7agsRNMrwuU2R.jpg,healthy 24,3,train,train
+train/healthy 25_jpg.rf.h7vO2oF61MRQn7uYVG8w.jpg,healthy 25,3,train,train
+train/healthy 26_jpg.rf.wWoGdAMsuJYggy1OFuzl.jpg,healthy 26,3,train,train
+train/healthy 28_jpg.rf.EXcJmKHO1kXm2aGD8Z1B.jpg,healthy 28,3,train,train
+train/healthy 2_jpg.rf.RyRibWuim1fkXq1qze95.jpg,healthy 2,3,train,train
+train/healthy 32_jpg.rf.IPy0c1PbeJrVG1WcKSe0.jpg,healthy 32,3,train,train
+train/healthy 34_jpg.rf.LbD9Jd0O5JTcuRDTwiO3.jpg,healthy 34,3,train,train
+train/healthy 35_jpg.rf.oGTYvrt5ZAbZA9VPHt67.jpg,healthy 35,3,train,train
+train/healthy 36_jpg.rf.sOaTXAfu9SuuXE5sL61A.jpg,healthy 36,3,train,train
+train/healthy 37_jpg.rf.yuSF5AskwHEKl6wKlUma.jpg,healthy 37,3,train,train
+train/healthy 39_jpg.rf.XKkE2s44o7pxa844jZM2.jpg,healthy 39,3,train,train
+train/healthy 3_jpg.rf.rZZSlgnDFzDsNouefkhj.jpg,healthy 3,3,train,train
+train/healthy 40_jpg.rf.h0OhHo53eLLelHwdnWfX.jpg,healthy 40,3,train,train
+train/healthy 4_jpg.rf.up0JQXHkVDDnSMCmjewf.jpg,healthy 4,3,train,train
+train/healthy 5_jpg.rf.GPrnvaEF4s5q4f56VkyG.jpg,healthy 5,3,train,train
+train/healthy 6_jpg.rf.A4dAybxp12519j7gP4CP.jpg,healthy 6,3,train,train
+train/healthy 7_jpg.rf.EOAwU35mHkRupvXKd07I.jpg,healthy 7,3,train,train
+train/healthy 8_jpg.rf.8YN0uYCjiLJDp6Zjz3aJ.jpg,healthy 8,3,train,train
+train/healthy 9_jpg.rf.RIfLrGqYk9UgNCrMvnia.jpg,healthy 9,3,train,train
+train/healthy12_jpg.rf.D4fYjgmfdJk0BxE7n38e.jpg,healthy12,3,train,train
+train/healthy13_jpg.rf.tGNq55QwItqenlsqFqEb.jpg,healthy13,3,train,train
+train/healthy15_jpg.rf.BSSM0CqFaVT9f84bh7dY.jpg,healthy15,3,train,train
+train/healthy16_jpg.rf.n6PqeTnvz8DmNcHPNs5X.jpg,healthy16,3,train,train
+train/healthy2_jpg.rf.ltUO5rD7GQjSD8TYc9u4.jpg,healthy2,3,train,train
+train/healthy3_jpg.rf.8mOEZFZHFdghl6jDqUZb.jpg,healthy3,3,train,train
+train/healthy4_jpg.rf.7vYVk1amkn6tiSExBop6.jpg,healthy4,3,train,train
+train/healthy5_jpg.rf.D9YELpWpzxxrMVLqLLJ9.jpg,healthy5,3,train,train
+train/healthy6_jpg.rf.qBky2ZWTrH6oAM0lnI5h.jpg,healthy6,3,train,train
+train/healthy7_jpg.rf.vnTnCEiBMcT23ffLQ793.jpg,healthy7,3,train,train
+train/healthy8_jpg.rf.AK3Ifq2B2cGmNOldMFDx.jpg,healthy8,3,train,train
+train/i_jpeg.rf.kyMFelJytECV2huju293.jpeg,i,98,test,train
+train/in_20220422-115307117137_jpg.rf.TfxGWUM8HRq6DrUNpXl3.jpg,in_20220422-115307117137,53,test,train
+train/in_20220422-124906236858_jpg.rf.RuUY6VPowDWPtUCLYTkq.jpg,in_20220422-124906236858,29,test,train
+train/in_20220422-125039770087_jpg.rf.UVvPLQ5u1Q6nBOQbnzTi.jpg,in_20220422-125039770087,29,test,train
+train/in_20220422-125255320054_jpg.rf.xACvfIww2W3xwRDvyY0O.jpg,in_20220422-125255320054,29,test,train
+train/in_20220422-125305714143_jpg.rf.Q82gdEQ6XIPqCGRLcvAu.jpg,in_20220422-125305714143,29,test,train
+train/in_20220425-045549907349_jpg.rf.ei2cxiNoQQVTeJzgRPuN.jpg,in_20220425-045549907349,31,train,train
+train/in_20220425-045649314565_jpg.rf.bXhxu0hi4Vn49FIpQ8Hb.jpg,in_20220425-045649314565,31,train,train
+train/in_20220425-045745128284_jpg.rf.BqbiUjLiFjcuyvLTAOBE.jpg,in_20220425-045745128284,31,train,train
+train/in_20220425-045958618484_jpg.rf.YvhKCsJuYkPr51HaSGkr.jpg,in_20220425-045958618484,31,train,train
+train/in_20220425-050555435035_jpg.rf.PjZWmRNbDAeTHL3U7BKP.jpg,in_20220425-050555435035,99,train,train
+train/in_20220425-051727491476_jpg.rf.lS3LULiBVbtbwqqG99Rf.jpg,in_20220425-051727491476,33,valid,train
+train/in_20220425-051916774014_jpg.rf.gG35lgwjfMoXLSTDa4Ee.jpg,in_20220425-051916774014,33,valid,train
+train/in_20220425-052929308139_jpg.rf.RfEH5PE2rnSnDj3JM2Hm.jpg,in_20220425-052929308139,43,test,train
+train/in_20220425-053114663236_jpg.rf.77oSZFfftYX5ySfDmPQ4.jpg,in_20220425-053114663236,43,test,train
+train/in_20220425-054122199446_jpg.rf.qaRmqWe0kH2N7MqvDPRs.jpg,in_20220425-054122199446,45,test,train
+train/in_20220425-054153138901_jpg.rf.F93kWiglS8SbQ1ilDcVR.jpg,in_20220425-054153138901,45,test,train
+train/in_20220425-061956612332_jpg.rf.6GZ1jjI87wJggF56oLYt.jpg,in_20220425-061956612332,54,test,train
+train/in_20220425-063451291120_jpg.rf.e9BaxJq1WtNetzQ9DIud.jpg,in_20220425-063451291120,100,train,train
+train/in_20220425-064657638940_jpg.rf.lDniTUmqbdyQFwxOV6UK.jpg,in_20220425-064657638940,46,train,train
+train/in_20220425-064717682322_jpg.rf.5gdRAfqpUl1tgUYRa0S7.jpg,in_20220425-064717682322,46,train,train
+train/in_20220425-065845016374_jpg.rf.GDxojPy5mwvty4LPAhQG.jpg,in_20220425-065845016374,18,test,train
+train/in_20220425-070039332065_jpg.rf.wn4iWNMK11Gf0CYtDxsd.jpg,in_20220425-070039332065,18,test,train
+train/in_20220425-070049191028_jpg.rf.gcjxjuHx9RKRWBFfP8CN.jpg,in_20220425-070049191028,18,test,train
+train/in_20220425-070116641352_jpg.rf.nqbqXdm8NcGPMcxKwndb.jpg,in_20220425-070116641352,18,test,train
+train/in_20220425-070202936575_jpg.rf.HKhRNTlZTZShVepwcXvn.jpg,in_20220425-070202936575,18,test,train
+train/in_20220425-070336698741_jpg.rf.TeeRBdSKgsLDnKEAljvs.jpg,in_20220425-070336698741,18,test,train
+train/in_20220425-072252046783_jpg.rf.qfWsCYylyz11oiyO3U5v.jpg,in_20220425-072252046783,24,train,train
+train/in_20220425-072313751048_jpg.rf.n7D5ihrYJBMcJOOoWM10.jpg,in_20220425-072313751048,24,train,train
+train/in_20220425-072406155969_jpg.rf.jWU71P2JYVRFuUvjq7vD.jpg,in_20220425-072406155969,24,train,train
+train/in_20220425-072604448023_jpg.rf.7fVVsSHg1q7b2QVIabtn.jpg,in_20220425-072604448023,24,train,train
+train/in_20220425-072738120596_jpg.rf.s6ff3b5TrvYnDNEJvd0A.jpg,in_20220425-072738120596,24,train,train
+train/in_20220426-073530653130_jpg.rf.c04cXnHod5Icxy5kJNvB.jpg,in_20220426-073530653130,0,train,train
+train/in_20220426-073703895736_jpg.rf.pLW6I6NzPbMDvk5dyMY4.jpg,in_20220426-073703895736,0,train,train
+train/in_20220426-073931559389_jpg.rf.wJZaUZCAlwi8RVU6Tfii.jpg,in_20220426-073931559389,0,train,train
+train/in_20220426-074156605284_jpg.rf.IuDkZtLOxkRCmdnWYrHo.jpg,in_20220426-074156605284,0,train,train
+train/in_20220426-074249303027_jpg.rf.RWIq7IKhsQJXKI8UQTUU.jpg,in_20220426-074249303027,0,train,train
+train/in_20220426-074436962889_jpg.rf.PRCQi0hYIDaLZeExef5G.jpg,in_20220426-074436962889,0,train,train
+train/in_20220426-074554297516_jpg.rf.CB1NnYbE9VuOMbOZV0iI.jpg,in_20220426-074554297516,0,train,train
+train/in_20220426-074717191244_jpg.rf.XUurhFk0Rt32dSeKNpVa.jpg,in_20220426-074717191244,0,train,train
+train/in_20220426-074929102728_jpg.rf.R4OdOXrGPGGP1cX88YRQ.jpg,in_20220426-074929102728,0,train,train
+train/in_20220426-075030502939_jpg.rf.ouXeQUDt9TlmTqq9no5O.jpg,in_20220426-075030502939,0,train,train
+train/in_20220426-090859511451_jpg.rf.kFW8At9VoiW4ufLfmPgW.jpg,in_20220426-090859511451,0,train,train
+train/in_20220426-090955186970_jpg.rf.8bSCqeKKMBCNCYRNORD5.jpg,in_20220426-090955186970,0,train,train
+train/in_20220426-091219308679_jpg.rf.dd3Zzrwt2k20hnU1npYK.jpg,in_20220426-091219308679,0,train,train
+train/in_20220426-091232261712_jpg.rf.HcDIk2FEFZIYkPx90o4I.jpg,in_20220426-091232261712,0,train,train
+train/in_20220426-091259052897_jpg.rf.C1BRIaPtuc2XaFtOQFYQ.jpg,in_20220426-091259052897,0,train,train
+train/in_20220426-091355940068_jpg.rf.yyXLDTYsBJW0SWBD3pTJ.jpg,in_20220426-091355940068,0,train,train
+train/in_20220426-091420105082_jpg.rf.sab9t1FaltG1CxkoEfSQ.jpg,in_20220426-091420105082,0,train,train
+train/in_20220426-091554897650_jpg.rf.HXq8qAShZjApQpo5ztaJ.jpg,in_20220426-091554897650,0,train,train
+train/in_20220426-091609151029_jpg.rf.UkroEWVRbtsa8v9FQ6oi.jpg,in_20220426-091609151029,0,train,train
+train/in_20220426-091704249420_jpg.rf.nfdC5NhtnqGlYpTDkdTb.jpg,in_20220426-091704249420,0,train,train
+train/in_20220426-091757028081_jpg.rf.QHxq8cqXZXoaUc4uVHID.jpg,in_20220426-091757028081,0,train,train
+train/in_20220426-102250136222_jpg.rf.AaOzytLD0EUqBY0e44gR.jpg,in_20220426-102250136222,0,train,train
+train/in_20220426-102651844401_jpg.rf.Krf7Cp152ybyYLZgAuBj.jpg,in_20220426-102651844401,0,train,train
+train/in_20220426-102716776019_jpg.rf.ytsAlr1ilybWWWi7Y2Ey.jpg,in_20220426-102716776019,0,train,train
+train/in_20220426-102746559434_jpg.rf.Il8cLzMKaOIdRUP5t5oE.jpg,in_20220426-102746559434,0,train,train
+train/in_20220426-102925236470_jpg.rf.u0YQHX6WAJnIRkyVFMgo.jpg,in_20220426-102925236470,0,train,train
+train/in_20220426-103028630489_jpg.rf.l099z3Lk3qCWWh89uRgc.jpg,in_20220426-103028630489,0,train,train
+train/in_20220426-103052396933_jpg.rf.jBHZ7smvNh3j4uEe1dMr.jpg,in_20220426-103052396933,0,train,train
+train/in_20220426-103213744214_jpg.rf.M26Ps84pFVYzXg2dwdrZ.jpg,in_20220426-103213744214,0,train,train
+train/in_20220426-103232263814_jpg.rf.j3XSMBRU9ctpnZiVU4D5.jpg,in_20220426-103232263814,0,train,train
+train/in_20220426-103243344783_jpg.rf.rGJSXtQjL8yok9Hx8VBP.jpg,in_20220426-103243344783,0,train,train
+train/in_20220426-103336968137_jpg.rf.QZPIikLnEkpCTT9iAwb8.jpg,in_20220426-103336968137,0,train,train
+train/in_20220426-103453528187_jpg.rf.lXY7BNvA5XM6sZFraeBM.jpg,in_20220426-103453528187,0,train,train
+train/in_20220426-104244992482_jpg.rf.L7x99PasLKWUY23TNc57.jpg,in_20220426-104244992482,101,valid,train
+train/in_20220426-122716598324_jpg.rf.F529KWGYGh4X0ZYqE9vo.jpg,in_20220426-122716598324,37,train,train
+train/in_20220426-122815711294_jpg.rf.lA00xThYYiczMZ2uaPq4.jpg,in_20220426-122815711294,37,train,train
+train/in_20220426-124356805148_jpg.rf.JSIfZRkR6NHluG0ZdDp2.jpg,in_20220426-124356805148,38,train,train
+train/in_20220426-124422242317_jpg.rf.vVwBmyOpmL2ePZndaTyC.jpg,in_20220426-124422242317,38,train,train
+train/in_20220426-124444267623_jpg.rf.nmhZR4rF5YgsoOaUQjwZ.jpg,in_20220426-124444267623,38,train,train
+train/in_20220427-060924760032_jpg.rf.dzCRyCvQLS1fntg8vpiU.jpg,in_20220427-060924760032,0,train,train
+train/in_20220427-060943957963_jpg.rf.jvYyEylVKF1qaiuUkta4.jpg,in_20220427-060943957963,0,train,train
+train/in_20220427-061004375698_jpg.rf.UxEYFhdrBw8Nl5pDm2xC.jpg,in_20220427-061004375698,0,train,train
+train/in_20220427-081914176137_jpg.rf.eEl0psNFbdMPtQy0AUju.jpg,in_20220427-081914176137,0,train,train
+train/in_20220427-082031425989_jpg.rf.S6gpi7RmwlnYsLQtA2Ay.jpg,in_20220427-082031425989,0,train,train
+train/in_20220427-082112796695_jpg.rf.IDr4pco4e6emCu2yixMJ.jpg,in_20220427-082112796695,0,train,train
+train/in_20220427-082117665111_jpg.rf.u7YghuU9Srv5RaofGyz8.jpg,in_20220427-082117665111,0,train,train
+train/in_20220427-084641974675_jpg.rf.WgJFvl9VDvdEP3nGvREl.jpg,in_20220427-084641974675,0,train,train
+train/in_20220427-084657268727_jpg.rf.JlM3iFXQyQxCXSLkkW2y.jpg,in_20220427-084657268727,0,train,train
+train/in_20220427-084721225745_jpg.rf.6KkC2LgXnCjEzet3WOLW.jpg,in_20220427-084721225745,0,train,train
+train/in_20220427-084748879646_jpg.rf.8C1T7L3JwOKjkbkE26Wg.jpg,in_20220427-084748879646,0,train,train
+train/in_20220427-084800027497_jpg.rf.MVyhPNZSMg4lsO3x2dM0.jpg,in_20220427-084800027497,0,train,train
+train/in_20220516-093248400198_jpg.rf.X2CTk349JwnC5O6u6TX9.jpg,in_20220516-093248400198,102,valid,train
+train/in_20220516-152119883510_jpg.rf.6Fia7rkmQi04Wyp1dcqF.jpg,in_20220516-152119883510,39,valid,train
+train/in_20220516-152128043427_jpg.rf.eqmkry6fViYhcYDn6CNB.jpg,in_20220516-152128043427,39,valid,train
+train/in_20220516-152151677447_jpg.rf.dKbRUwIU3Q5OWjmFlw8K.jpg,in_20220516-152151677447,39,valid,train
+train/in_20220516-152740303521_jpg.rf.ajPWvDaws2OSS9tSISIa.jpg,in_20220516-152740303521,40,valid,train
+train/l_jpg.rf.Lpb0iEHFsbUylRRSXRge.jpg,l,103,valid,train
+train/m_jpeg.rf.qq5KTAaDXacIVyyXEDkQ.jpeg,m,104,test,train
+train/p_jpeg.rf.jqyv7Qq6c2Y2KfWjxFz4.jpeg,p,105,train,train
+train/pulses 12_jpg.rf.WStTj13z4Wg1ZkFiTcnh.jpg,pulses 12,11,valid,train
+train/pulses 13_jpg.rf.93TaWnIJLCR03T5RYPKh.jpg,pulses 13,11,valid,train
+train/pulses 1_jpg.rf.ewd4ImEt4qINLR8k66Pu.jpg,pulses 1,11,valid,train
+train/pulses 22_jpg.rf.F7mHPwdxIWvSUzKwTnvx.jpg,pulses 22,11,valid,train
+train/pulses 23_jpg.rf.tPZ0gPXLrXyhhjkSgjaJ.jpg,pulses 23,11,valid,train
+train/pulses 2_jpg.rf.iCdFL9diW7rWpsYrWxvo.jpg,pulses 2,11,valid,train
+train/pulses 33_jpg.rf.DdBWeULijPdFKdlyQkaQ.jpg,pulses 33,11,valid,train
+train/pulses 3_jpg.rf.l1d83xYMKjW0JXcTzlKx.jpg,pulses 3,11,valid,train
+train/pulses 43_jpg.rf.FJjnGMkpH88xeYbsdvL9.jpg,pulses 43,11,valid,train
+train/pulses 44_jpg.rf.sJd9282dJFKEsEX4gItm.jpg,pulses 44,11,valid,train
+train/pulses 4_jpg.rf.PHHMiPdDWkC4JZhp8cHh.jpg,pulses 4,11,valid,train
+valid/12_jpg.rf.kiT0EqNYqHtLstdSAtOK.jpg,12,106,valid,valid
+valid/15_jpg.rf.quViI9bdjda4kXjWug9r.jpg,15,107,train,valid
+valid/18_jpg.rf.G9OZ797t8ta7EV1QrzKY.jpg,18,108,test,valid
+valid/20220510_102500_jpg.rf.3FseKrO6tvRWWFhPNHgb.jpg,20220510_102500,22,test,valid
+valid/20220510_103751_jpg.rf.wfSAaDPvDgsX1bFjnKdH.jpg,20220510_103751,22,test,valid
+valid/20220510_103829_jpg.rf.nCdXUtIO3Sx0UXTkhQrU.jpg,20220510_103829,22,test,valid
+valid/20220510_104944_jpg.rf.ahx0PiH8NrJWUjLfLd57.jpg,20220510_104944,26,train,valid
+valid/20220601_115944_jpg.rf.oDqMjsZLatOnSkQhLly6.jpg,20220601_115944,9,valid,valid
+valid/20220601_120114_jpg.rf.DAPWgPjpKJx0m8fuESqd.jpg,20220601_120114,9,valid,valid
+valid/20220601_120414_jpg.rf.PnMhwYUOaABhJmnssHrX.jpg,20220601_120414,9,valid,valid
+valid/20220601_120522_jpg.rf.NC1Qz1aGdqFRhBNJygQI.jpg,20220601_120522,9,valid,valid
+valid/20220601_121028_jpg.rf.WHorHL53cAE2pmpZmM4Z.jpg,20220601_121028,9,valid,valid
+valid/20220601_151712_jpg.rf.UAIgLe7hkfGA1m1pg2Mg.jpg,20220601_151712,1,train,valid
+valid/20220601_151734_jpg.rf.1X9e1WC9HVK31J875LoJ.jpg,20220601_151734,1,train,valid
+valid/20220601_151800_jpg.rf.T6V7ZQsBPL8P24aQVAES.jpg,20220601_151800,1,train,valid
+valid/20220601_151825_jpg.rf.aukoWhGurcKA8YVxf2Bs.jpg,20220601_151825,1,train,valid
+valid/20220601_151932_jpg.rf.jrzaagGDF1KZCLHcanEs.jpg,20220601_151932,1,train,valid
+valid/20220601_152027_jpg.rf.44EO5OFuhwgoSg30awkY.jpg,20220601_152027,1,train,valid
+valid/20220601_152108_jpg.rf.DkiGTJYS31hUtaca5zMn.jpg,20220601_152108,1,train,valid
+valid/20220601_152157_jpg.rf.m4SKUeBeosRctiTbXOzy.jpg,20220601_152157,1,train,valid
+valid/20220601_153035_jpg.rf.1PZJCkM8wWK04Ae0oCib.jpg,20220601_153035,16,train,valid
+valid/20220601_153125_jpg.rf.w1Q4xTZSiyNDqzgELmLg.jpg,20220601_153125,16,train,valid
+valid/20220720_151541_jpg.rf.18S4RwDnbcMlaSjs7llr.jpg,20220720_151541,21,test,valid
+valid/20220720_163039_jpg.rf.1sEYp7fcHyKj0l8sGOmg.jpg,20220720_163039,0,train,valid
+valid/20220720_163312_jpg.rf.3YsZinU15pIexn4U6Zoz.jpg,20220720_163312,0,train,valid
+valid/20220818_143931-jpg_jpg.rf.2YffgLZgCVZqp20c0APJ.jpg,20220818_143931-jpg,0,train,valid
+valid/20220818_144027-jpg_jpg.rf.4SGWenjrHTT95Yt5NuoF.jpg,20220818_144027-jpg,0,train,valid
+valid/20220818_150402-jpg_jpg.rf.cSlTHvteSuVgZEmnmUe6.jpg,20220818_150402-jpg,28,test,valid
+valid/20220818_152850-jpg_jpg.rf.todZJiTV5WfwYl6mZNLk.jpg,20220818_152850-jpg,0,train,valid
+valid/20220818_153110-jpg_jpg.rf.MpPGNtyOmRfTSnWWcfRa.jpg,20220818_153110-jpg,0,train,valid
+valid/23_jpg.rf.3cKvoabJqfypS2yfy0Hm.jpg,23,109,test,valid
+valid/25_jpg.rf.3G5bFQhxGLY0Pq38WHYc.jpg,25,110,test,valid
+valid/31_jpg.rf.1JAEKJioplFuS57vqOfB.jpg,31,111,test,valid
+valid/6_jpg.rf.5gWW57PiDAjESJYjnh5N.jpg,6,112,train,valid
+valid/9_jpg.rf.uGNGVDI56EP0U8t8zfZ2.jpg,9,113,test,valid
+valid/DSC_0063_JPG.rf.35BC6ot61pv2GXthoIwZ.JPG,DSC_0063,6,valid,valid
+valid/DSC_0065_JPG.rf.BuhiJDVCetb8lWl7M9b4.JPG,DSC_0065,6,valid,valid
+valid/DSC_0065_JPG.rf.ItVTN711bosHqJSZ5gCf.JPG,DSC_0065,6,valid,valid
+valid/DSC_0067_JPG.rf.KNaitnjLMCAHZRW0mSjj.JPG,DSC_0067,6,valid,valid
+valid/DSC_0067_JPG.rf.xtXult35A1GjMqXwB79H.JPG,DSC_0067,6,valid,valid
+valid/DSC_0068_JPG.rf.3fmXlZtHcDwsNCY2sqv4.JPG,DSC_0068,6,valid,valid
+valid/DSC_0068_JPG_jpg.rf.SPjSScgSAHUlaYsLTLnp.jpg,DSC_0068_JPG,6,valid,valid
+valid/DSC_0070_JPG.rf.KlzVr4SzXXJD66y64SP8.JPG,DSC_0070,6,valid,valid
+valid/DSC_0071_JPG.rf.nwi4oyxpGS3Py3SXNgOm.JPG,DSC_0071,6,valid,valid
+valid/DSC_0072_JPG.rf.0uTJOCewcWcUgMFnousU.JPG,DSC_0072,6,valid,valid
+valid/DSC_0073_JPG.rf.1g2c1VklrWyvkFHwYY8x.JPG,DSC_0073,6,valid,valid
+valid/DSC_0074_JPG.rf.zI3bF4qwvvz12RvJMyjK.JPG,DSC_0074,6,valid,valid
+valid/IMG_20220601_105203_jpg.rf.8tF5cCk6pm5NFRpiaFX8.jpg,IMG_20220601_105203,0,train,valid
+valid/IMG_20220601_105343_jpg.rf.LV8gUrQr90B3eZbULzyk.jpg,IMG_20220601_105343,0,train,valid
+valid/IMG_20220601_105952_jpg.rf.fnxT6OA415lawOrIR9jt.jpg,IMG_20220601_105952,0,train,valid
+valid/IMG_20220601_110459_jpg.rf.2hpcisgRNzjTfkvzzGVA.jpg,IMG_20220601_110459,0,train,valid
+valid/IMG_20220601_110459_jpg.rf.9bUugWk7T4y0OO9eGbkf.jpg,IMG_20220601_110459,0,train,valid
+valid/IMG_20220601_110849_jpg.rf.0EsoObQginWQNE5v8lPZ.jpg,IMG_20220601_110849,0,train,valid
+valid/IMG_20220601_111549_jpg.rf.1WBaoHSD9QfFQ60cq2cY.jpg,IMG_20220601_111549,0,train,valid
+valid/IMG_20220601_112802_jpg.rf.2uaDl92ZtfkFOw4Oavan.jpg,IMG_20220601_112802,0,train,valid
+valid/IMG_20220601_150111_jpg.rf.3fu2iwcNgdT9ouSbPtgi.jpg,IMG_20220601_150111,1,train,valid
+valid/IMG_20220601_150208_jpg.rf.oFTbX6o91OJtEYtA8qdA.jpg,IMG_20220601_150208,1,train,valid
+valid/IMG_20220601_151028_jpg.rf.M6OiuIVjsAT3GUeFqrI4.jpg,IMG_20220601_151028,1,train,valid
+valid/IMG_20220601_151330_jpg.rf.TiGLjCocyTkmLwiaSBP2.jpg,IMG_20220601_151330,1,train,valid
+valid/IMG_20220601_151338_jpg.rf.2phvlFPRFAd66MWV9n58.jpg,IMG_20220601_151338,1,train,valid
+valid/IMG_20220601_151434_jpg.rf.3gTfwuFtfC9wb8QIT3SU.jpg,IMG_20220601_151434,1,train,valid
+valid/IMG_20220601_151500_jpg.rf.oXAaBnsoc6g24Zez0Dcg.jpg,IMG_20220601_151500,1,train,valid
+valid/IMG_20220716_111112_jpg.rf.0gC3Z9y4h4tkZykDiQhr.jpg,IMG_20220716_111112,44,train,valid
+valid/IMG_20220720_144306_jpg.rf.34su03zUdBAYKsccpJBi.jpg,IMG_20220720_144306,0,train,valid
+valid/IMG_20220720_144348_jpg.rf.3RtX2crPSmu9YAQ9b9nG.jpg,IMG_20220720_144348,0,train,valid
+valid/IMG_20220720_144730_jpg.rf.Tv7iJMHEvFtvLNc7ARRv.jpg,IMG_20220720_144730,0,train,valid
+valid/IMG_20220720_163504_jpg.rf.12rcdBRKrvR5FogboXbl.jpg,IMG_20220720_163504,0,train,valid
+valid/IMG_20220720_163547_jpg.rf.0M2NI3iGkA8BZwGA9TVA.jpg,IMG_20220720_163547,0,train,valid
+valid/IMG_20220818_144306-jpg_jpg.rf.jZe4PmMr8OrjH00EsJN7.jpg,IMG_20220818_144306-jpg,0,train,valid
+valid/IMG_20220818_144324-jpg_jpg.rf.PYH2wv1klfNtcBUp4Lu7.jpg,IMG_20220818_144324-jpg,0,train,valid
+valid/IMG_20220818_144712-jpg_jpg.rf.0iU7labZBHvsQEynjwty.jpg,IMG_20220818_144712-jpg,0,train,valid
+valid/IMG_20220818_144740-jpg_jpg.rf.bPT65nKlpC1fN2RZ0Pg1.jpg,IMG_20220818_144740-jpg,0,train,valid
+valid/IMG_20220818_150951-jpg_jpg.rf.AYnsIU19tLX0hh5KWf7u.jpg,IMG_20220818_150951-jpg,23,valid,valid
+valid/IMG_20220818_151314-jpg_jpg.rf.1Ch8U2PpVCSU7DmOlpN0.jpg,IMG_20220818_151314-jpg,23,valid,valid
+valid/IMG_20220818_152218-jpg_jpg.rf.ocois8vozZKobesqs9NE.jpg,IMG_20220818_152218-jpg,0,train,valid
+valid/IMG_20220818_152504-jpg_jpg.rf.fPQTvwISmFkFMB7jysy3.jpg,IMG_20220818_152504-jpg,0,train,valid
+valid/IMG_20220818_152511-jpg_jpg.rf.Wl63hrY12MuMTvUobjDS.jpg,IMG_20220818_152511-jpg,0,train,valid
+valid/IMG_20220818_152524-jpg_jpg.rf.jcrCX855pipe6WZme5H0.jpg,IMG_20220818_152524-jpg,0,train,valid
+valid/IMG_5173_JPG_jpg.rf.BauYhcPO0uVbj7tiKsID.jpg,IMG_5173_JPG,7,train,valid
+valid/IMG_5176_JPG_jpg.rf.FbRhidJ2fWOoYj1KjQZb.jpg,IMG_5176_JPG,7,train,valid
+valid/IMG_5181_JPG_jpg.rf.ZRNG72vEZkwUP7xXwX0y.jpg,IMG_5181_JPG,7,train,valid
+valid/IMG_5182_JPG_jpg.rf.0prtgn8rVq378NlwcXVN.jpg,IMG_5182_JPG,7,train,valid
+valid/IMG_5189_JPG_jpg.rf.aeHg3956AJWi8dq6Jr6a.jpg,IMG_5189_JPG,7,train,valid
+valid/IMG_5191_JPG_jpg.rf.0knmW3V17i5cvClqxXuy.jpg,IMG_5191_JPG,7,train,valid
+valid/IMG_5191_JPG_jpg.rf.fHL3Z9IBQW4ogFLDhMDR.jpg,IMG_5191_JPG,7,train,valid
+valid/IMG_5201_JPG_jpg.rf.2UUzmDz79o0iBSUMN9US.jpg,IMG_5201_JPG,10,train,valid
+valid/IMG_5220_JPG_jpg.rf.13U1QLzaq1VuIa066vU6.jpg,IMG_5220_JPG,32,valid,valid
+valid/IMG_5242_JPG_jpg.rf.nV8pikZAeKJ97UhRV62w.jpg,IMG_5242_JPG,4,train,valid
+valid/IMG_5245_JPG_jpg.rf.0JIl3dzSytdcvADR2RuW.jpg,IMG_5245_JPG,4,train,valid
+valid/IMG_5246_JPG_jpg.rf.L7IHaaBMw5K3w7uc5h81.jpg,IMG_5246_JPG,4,train,valid
+valid/IMG_5247_JPG_jpg.rf.KlNUffsLLlUfMcOMyFHO.jpg,IMG_5247_JPG,4,train,valid
+valid/IMG_5255_JPG_jpg.rf.tNZiJkoWWuwckkcPW3wp.jpg,IMG_5255_JPG,4,train,valid
+valid/IMG_5258_JPG_jpg.rf.0AogCxz1krdkk7htqZHF.jpg,IMG_5258_JPG,4,train,valid
+valid/IMG_5264_JPG_jpg.rf.aN8d8VvJpR3hFw5vNWfV.jpg,IMG_5264_JPG,4,train,valid
+valid/IMG_5270_JPG_jpg.rf.2UPtMleBMT0AguG5kMd9.jpg,IMG_5270_JPG,4,train,valid
+valid/IMG_5278_JPG_jpg.rf.lwa240lqF9iZrV2Dz41z.jpg,IMG_5278_JPG,4,train,valid
+valid/IMG_5305_JPG_jpg.rf.WZNc4b7HUNXwNV6ytJla.jpg,IMG_5305_JPG,114,test,valid
+valid/IMG_5317_JPG_jpg.rf.PqDSo2o5uWBNbcfDBEWv.jpg,IMG_5317_JPG,115,test,valid
+valid/IMG_5337_JPG_jpg.rf.wxQdiwBeTZurN7MCaXti.jpg,IMG_5337_JPG,25,test,valid
+valid/IMG_5343_JPG_jpg.rf.DBZDrTFzjZBcLFP1gGn9.jpg,IMG_5343_JPG,19,test,valid
+valid/IMG_6170_JPG_jpg.rf.3U1U0teiINsis1iamfUF.jpg,IMG_6170_JPG,8,train,valid
+valid/IMG_6176_JPG_jpg.rf.0Gslqkxic7UhGW90fES5.jpg,IMG_6176_JPG,8,train,valid
+valid/IMG_6207_JPG_jpg.rf.2dtsEvojzyTPJju6b4L8.jpg,IMG_6207_JPG,35,test,valid
+valid/IMG_6214_JPG_jpg.rf.0BLLvt1uTiTguTHLBpTP.jpg,IMG_6214_JPG,20,train,valid
+valid/IMG_6515-JPG_jpg.rf.1dTOeA9sKarKyo1KyXAo.jpg,IMG_6515-JPG,30,test,valid
+valid/IMG_6519-JPG_jpg.rf.P3RKWtcPzXSSpCO01ZBH.jpg,IMG_6519-JPG,30,test,valid
+valid/IMG_6523-JPG_jpg.rf.cZxm2lRalRVN2BhXZ12N.jpg,IMG_6523-JPG,15,train,valid
+valid/IMG_6525-JPG_jpg.rf.qrZAd7VxTpLHkVqD5PDD.jpg,IMG_6525-JPG,15,train,valid
+valid/IMG_6526-JPG_jpg.rf.1cmCk0wBCL8qmSnfK3c7.jpg,IMG_6526-JPG,15,train,valid
+valid/IMG_6528-JPG_jpg.rf.c44yT5LqGFhYvQ2Ygc0w.jpg,IMG_6528-JPG,15,train,valid
+valid/IMG_6529-JPG_jpg.rf.CFxIFrULG5TgGTTb6iBw.jpg,IMG_6529-JPG,15,train,valid
+valid/IMG_6538-JPG_jpg.rf.WdPDQvioCnxTIQC89WRw.jpg,IMG_6538-JPG,15,train,valid
+valid/IMG_6541-JPG_jpg.rf.dhnn5qkSO5PpBOUSB3Zf.jpg,IMG_6541-JPG,42,train,valid
+valid/IMG_6550-JPG_jpg.rf.cXJuf9Lbv3mDSsdnkIXv.jpg,IMG_6550-JPG,36,valid,valid
+valid/S20211220_0003_jpg.rf.IG5nRXv1kj0NQHLJkwWl.jpg,S20211220_0003,5,train,valid
+valid/S20211220_0012_jpg.rf.nXqjo0mZUJ3ZdnK3SSly.jpg,S20211220_0012,5,train,valid
+valid/S20211220_0013_jpg.rf.i7RiHSNj3zxaNUt9tZ4A.jpg,S20211220_0013,5,train,valid
+valid/S20211220_0015_jpg.rf.cPh24lpP8cNBRWsIc5Gq.jpg,S20211220_0015,5,train,valid
+valid/S20211220_0020_jpg.rf.isLf5542AGDHYyxQ200h.jpg,S20211220_0020,5,train,valid
+valid/S20211220_0035_jpg.rf.hxySiLUcZX5oWpulfOrz.jpg,S20211220_0035,5,train,valid
+valid/S20211220_0038_jpg.rf.KuskukzVrUEkylLd5EFW.jpg,S20211220_0038,5,train,valid
+valid/S20211220_0055_jpg.rf.nrpSdJ63D1mMZSMIYKPb.jpg,S20211220_0055,5,train,valid
+valid/S20211220_0065_jpg.rf.1pgIolDzxT5jzFQNSLAb.jpg,S20211220_0065,5,train,valid
+valid/b_jpg.rf.Eurn6fqNZXY5tj8vrorp.jpg,b,116,test,valid
+valid/dal 13_jpg.rf.CHf9Nu3ofyR4JFQ9Cp0j.jpg,dal 13,14,valid,valid
+valid/dal 14_jpg.rf.xBNhL7kUw6nzjq22mwZy.jpg,dal 14,14,valid,valid
+valid/dal 2_jpg.rf.FtRJbBMa8aiUldWIxDWk.jpg,dal 2,14,valid,valid
+valid/dal 42_jpg.rf.pZr7mCaaFBOPAN600PUE.jpg,dal 42,14,valid,valid
+valid/e_jpg.rf.9LmxlXd09bNKuRdnqSe3.jpg,e,117,test,valid
+valid/fusarium 15_jpg.rf.pIDzUTyU6Me6iOYIM45e.jpg,fusarium 15,2,train,valid
+valid/fusarium 22_jpg.rf.5mWuV9T9NrQDeFkpTNgy.jpg,fusarium 22,2,train,valid
+valid/fusarium 28_jpg.rf.rueEM7kS2dRVPCAf2Opx.jpg,fusarium 28,2,train,valid
+valid/fusarium 30_jpg.rf.VOhpxVdMl6WZxQIyEz9a.jpg,fusarium 30,2,train,valid
+valid/fusarium 31_jpg.rf.5QD99z0JgwX2KyGj5Xur.jpg,fusarium 31,2,train,valid
+valid/fusarium 38_jpg.rf.3GGxQ0bWetHEv9VDIyJS.jpg,fusarium 38,2,train,valid
+valid/fusarium 39_jpg.rf.fd5VLbQTDssuT2hdItAE.jpg,fusarium 39,2,train,valid
+valid/fusarium 3_jpg.rf.H6RO10eDmwzqoyQKDWoC.jpg,fusarium 3,2,train,valid
+valid/fusarium 9_jpg.rf.g8b0kN5la4wYhJvWnKih.jpg,fusarium 9,2,train,valid
+valid/fusarium11_jpg.rf.afgcHvev2TVi7h9mM9pL.jpg,fusarium11,2,train,valid
+valid/fusarium12_jpg.rf.frMFotUcjNYODA8cOY1f.jpg,fusarium12,2,train,valid
+valid/fusarium17_jpg.rf.1wOBX27sM52FQd5TE3JP.jpg,fusarium17,2,train,valid
+valid/fusarium3_jpg.rf.oE3lCqRicOjlpANVKEPS.jpg,fusarium3,2,train,valid
+valid/fusarium8_jpg.rf.DXuGyM7a83RikxUYCfiF.jpg,fusarium8,2,train,valid
+valid/healthy 10_jpg.rf.HIHqnhORpWfaYsAgMuvJ.jpg,healthy 10,3,train,valid
+valid/healthy 15_jpg.rf.1HqvqeqD1qcvnbgdxCla.jpg,healthy 15,3,train,valid
+valid/healthy 16_jpg.rf.8yUKyfy7CBRsbj9GLd70.jpg,healthy 16,3,train,valid
+valid/healthy 20_jpg.rf.oRVBYlTzZWmwdsFGVgVE.jpg,healthy 20,3,train,valid
+valid/healthy 30_jpg.rf.29zhgt5PJcNYbUYFhzTR.jpg,healthy 30,3,train,valid
+valid/healthy 31_jpg.rf.job7g2Dw51ntNnwyeec3.jpg,healthy 31,3,train,valid
+valid/healthy 38_jpg.rf.3M7pE0GuAoQBlQbrnONU.jpg,healthy 38,3,train,valid
+valid/healthy11_jpg.rf.jjwBMTvenGRoYmMPZCrb.jpg,healthy11,3,train,valid
+valid/healthy17_jpg.rf.1odvRDAsAu9CxPPh1XmN.jpg,healthy17,3,train,valid
+valid/healthy1_jpg.rf.ipUQcibzRvlRq3XNeudo.jpg,healthy1,3,train,valid
+valid/healthy20_jpg.rf.xrZtitXdUHYRfX1AG0QK.jpg,healthy20,3,train,valid
+valid/healthy9_jpg.rf.hcAmMvQFvSu4SQXHrFHw.jpg,healthy9,3,train,valid
+valid/in_20220422-115419181802_jpg.rf.EUcIYbFXOVfdqDIxRXsT.jpg,in_20220422-115419181802,53,test,valid
+valid/in_20220422-124943408782_jpg.rf.lO9y5s6YViMQFI0mLpHB.jpg,in_20220422-124943408782,29,test,valid
+valid/in_20220422-125108735991_jpg.rf.UkDSxQQTQV19VkaQ2M4B.jpg,in_20220422-125108735991,29,test,valid
+valid/in_20220425-045731953732_jpg.rf.Ja7Vf2ADfBKjDboBfwSr.jpg,in_20220425-045731953732,31,train,valid
+valid/in_20220425-051645793342_jpg.rf.XYGWRlW1fK3vgE9OPnD6.jpg,in_20220425-051645793342,33,valid,valid
+valid/in_20220425-054355004111_jpg.rf.3NW3DaT8YiPD3N2xyNWJ.jpg,in_20220425-054355004111,45,test,valid
+valid/in_20220425-055100992215_jpg.rf.I1zWABIVGL8SI8o1iuD7.jpg,in_20220425-055100992215,118,valid,valid
+valid/in_20220425-061805172716_jpg.rf.rZ9na71E4QQqfizS0tVS.jpg,in_20220425-061805172716,54,test,valid
+valid/in_20220425-064639582207_jpg.rf.xjemkM5orvkEkpWSPrgN.jpg,in_20220425-064639582207,46,train,valid
+valid/in_20220425-070035783639_jpg.rf.b2mJAOtcQRryqniSxArS.jpg,in_20220425-070035783639,18,test,valid
+valid/in_20220425-070057260822_jpg.rf.iTGqQrlR0CdL1dZlGiVa.jpg,in_20220425-070057260822,18,test,valid
+valid/in_20220425-070142300795_jpg.rf.vO9Ni5w0aFc6N1jYXeb4.jpg,in_20220425-070142300795,18,test,valid
+valid/in_20220425-070308062231_jpg.rf.gdmUAi4cYhA7MOvOSLOi.jpg,in_20220425-070308062231,18,test,valid
+valid/in_20220425-070408361283_jpg.rf.GZqMNlL9B9TROnxne10p.jpg,in_20220425-070408361283,18,test,valid
+valid/in_20220425-070421203665_jpg.rf.9KRyjKQ4VNtPqESRQ1Pm.jpg,in_20220425-070421203665,18,test,valid
+valid/in_20220425-072344806944_jpg.rf.qNJjUVzFNyxOksygaG66.jpg,in_20220425-072344806944,24,train,valid
+valid/in_20220425-072719572785_jpg.rf.ejrTGuDu16aX4MsDEBYc.jpg,in_20220425-072719572785,24,train,valid
+valid/in_20220425-072809002195_jpg.rf.tN7G6JRDsuJwMAj4qFtR.jpg,in_20220425-072809002195,24,train,valid
+valid/in_20220425-072819314775_jpg.rf.9qGHjzfg1JAW926DnFMQ.jpg,in_20220425-072819314775,24,train,valid
+valid/in_20220426-091017550538_jpg.rf.bNQGS4hDvo1u6QLRWEMs.jpg,in_20220426-091017550538,0,train,valid
+valid/in_20220426-091111799322_jpg.rf.la2spz0s5Hyl9EHNR3Jk.jpg,in_20220426-091111799322,0,train,valid
+valid/in_20220426-091345240740_jpg.rf.aw8qgJnsgqmuKZekgVof.jpg,in_20220426-091345240740,0,train,valid
+valid/in_20220426-091543060435_jpg.rf.2s7Od49c7TYzpw3AHw8Z.jpg,in_20220426-091543060435,0,train,valid
+valid/in_20220426-091813406531_jpg.rf.OfrsV3YxwEupqOxbdEbz.jpg,in_20220426-091813406531,0,train,valid
+valid/in_20220426-102631998679_jpg.rf.Ln6P50dKaX6sGwOsitEl.jpg,in_20220426-102631998679,0,train,valid
+valid/in_20220426-102941648045_jpg.rf.vkTo6glhktcs14M61Z0p.jpg,in_20220426-102941648045,0,train,valid
+valid/in_20220426-103320987067_jpg.rf.T32OwlLOswzhtBQFke3a.jpg,in_20220426-103320987067,0,train,valid
+valid/in_20220426-122748164105_jpg.rf.IsQ5EkNqNIGHgncp6YeX.jpg,in_20220426-122748164105,37,train,valid
+valid/in_20220426-122906135072_jpg.rf.Aoz0kzV5JuAF3sF4jvOw.jpg,in_20220426-122906135072,37,train,valid
+valid/in_20220426-124516353475_jpg.rf.2eIxGFh4uyjd2RxMsg3T.jpg,in_20220426-124516353475,38,train,valid
+valid/in_20220427-061041729960_jpg.rf.c44B24aI1OLLwtYEuND9.jpg,in_20220427-061041729960,0,train,valid
+valid/in_20220427-081938501010_jpg.rf.vZeKdCg5Htpyrnnao2p6.jpg,in_20220427-081938501010,0,train,valid
+valid/in_20220427-082055431383_jpg.rf.p6stvhrN2vKHraoXHYUv.jpg,in_20220427-082055431383,0,train,valid
+valid/in_20220427-085004844596_jpg.rf.QhM5yCATk2XYwlsGpn4N.jpg,in_20220427-085004844596,0,train,valid
+valid/in_20220427-085025545015_jpg.rf.iboQEEhvYPiZccbNxQbr.jpg,in_20220427-085025545015,0,train,valid
+valid/in_20220516-152111977673_jpg.rf.i7NKPU7NJbIL7yu348P9.jpg,in_20220516-152111977673,39,valid,valid
+valid/in_20220516-152728361011_jpg.rf.JoPBFn7vnQkP8hSMx2V6.jpg,in_20220516-152728361011,40,valid,valid
+valid/in_20220516-152736478559_jpg.rf.F1DgRM0NmtO52so9lgZL.jpg,in_20220516-152736478559,40,valid,valid
+valid/in_20220516-152803378833_jpg.rf.o3yHja2kJNC8HLiDy1v2.jpg,in_20220516-152803378833,40,valid,valid
+valid/j_jpg.rf.3oic7oGWpYFlzwbfFKs0.jpg,j,119,test,valid
+valid/k_jpg.rf.nrT9jo5641d1lrwsZZK1.jpg,k,120,test,valid
+valid/pulses 14_jpg.rf.0tpoqksdkVzaTk5gDV2G.jpg,pulses 14,11,valid,valid
+valid/pulses 24_jpg.rf.YqVGCUWCQ8cLpraPP9Ij.jpg,pulses 24,11,valid,valid
+valid/pulses 32_jpg.rf.nxAL9raFBcPG76VJJQlD.jpg,pulses 32,11,valid,valid
