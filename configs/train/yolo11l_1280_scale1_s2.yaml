@@ -1,0 +1,15 @@
+# Scale-robustness variant. ONE change from yolo11l_1280_s2: random zoom range widened (ultralytics scale 0.5 -> 0.9, i.e. 0.1x to 1.9x).
+# Motivation: detector misses most kernels on close-ups and counts ~10% too few on smaller phone plates (kernel size differs from training).
+# Everything else (including colour/flip/rotation/mixup) is left at the baseline default so the effect of scale alone can be read.
+model: yolo11l.pt        # AGPL-3.0 weights/code (ultralytics); note in README/report
+data: data/yolo/data.yaml
+imgsz: 1280
+epochs: 100
+batch: 8
+seed: 2
+patience: 30
+workers: 8
+project: runs
+name: yolo11l_1280_scale1_s2
+augment:
+  scale: 0.9

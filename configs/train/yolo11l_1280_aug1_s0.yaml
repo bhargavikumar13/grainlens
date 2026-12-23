@@ -1,0 +1,19 @@
+# Colour/background-robust augmentation variant (domain shift seen on phone-photo plates).
+# Differences from yolo11l_1280_s0: stronger hue/saturation/value jitter, vertical flips and rotation, mixup.
+model: yolo11l.pt        # AGPL-3.0 weights/code (ultralytics); note in README/report
+data: data/yolo/data.yaml
+imgsz: 1280
+epochs: 100
+batch: 8
+seed: 0
+patience: 30
+workers: 8
+project: runs
+name: yolo11l_1280_aug1_s0
+augment:
+  hsv_h: 0.04
+  hsv_s: 0.8
+  hsv_v: 0.6
+  flipud: 0.5
+  degrees: 15
+  mixup: 0.1
