@@ -1,0 +1,12 @@
+# Option 2 (docs/kiwoli_finetune_plan.md): baseline + 1,000 Kiwoli single-kernel images, pseudo-labelled.
+# One file = one experiment. Edit only via a new file so every result maps to a config.
+model: yolo11l.pt        # AGPL-3.0 weights/code (ultralytics); note in README/report
+data: data/yolo_kiw/data.yaml
+imgsz: 1280
+epochs: 100
+batch: 8
+seed: 1
+patience: 30
+workers: 8               # keep the GPU fed: idle nodes are shut down after 20 min of low utilisation
+project: runs
+name: yolo11l_1280_kiw_s1
